@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dpvy7srpro8oc"]
+
+[ext_resource type="Texture2D" uid="uid://bg7cktvu5pngu" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-background.png" id="1_r42ek"]
+[ext_resource type="PackedScene" uid="uid://dsew55joikow0" path="res://Scenes/main_menu_options.tscn" id="3_eunpo"]
+[ext_resource type="PackedScene" uid="uid://p3fe72h8xu0p" path="res://Scenes/settings_menu.tscn" id="7_wffe2"]
+
+[node name="main_menu" type="Node2D" unique_id=1363810228]
+
+[node name="BackgroundImage" type="CanvasLayer" parent="." unique_id=882414401]
+
+[node name="TextureRect" type="TextureRect" parent="BackgroundImage" unique_id=1222391652]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_r42ek")
+
+[node name="settings_menu" parent="." unique_id=1097883750 instance=ExtResource("7_wffe2")]
+visible = false
+
+[node name="main_menu_options" parent="." unique_id=1307044737 instance=ExtResource("3_eunpo")]

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dsew55joikow0"]
+
+[ext_resource type="Script" uid="uid://cuets3udu0vmv" path="res://Scenes/main_menu_options.gd" id="1_g3qy7"]
+[ext_resource type="Theme" path="res://assets/main_theme.tres" id="2_x3s7d"]
+[ext_resource type="AudioStream" uid="uid://bjfvjposorqod" path="res://Assets/coin.wav" id="3_x3s7d"]
+
+[node name="main_menu_options" type="CanvasLayer" unique_id=1307044737]
+script = ExtResource("1_g3qy7")
+
+[node name="LaunchButtonsMarginContainer" type="MarginContainer" parent="." unique_id=1400640822]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+theme = ExtResource("2_x3s7d")
+theme_override_constants/margin_left = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LaunchButtonsMarginContainer" unique_id=1224486575]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LaunchButtonsMarginContainer/HBoxContainer" unique_id=496013836]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="PlayButton" type="Button" parent="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer" unique_id=600640670]
+layout_mode = 2
+text = "PLAY"
+
+[node name="SettingsButton" type="Button" parent="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer" unique_id=336748507]
+layout_mode = 2
+text = "SETTINGS"
+
+[node name="ExitButton" type="Button" parent="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer" unique_id=2013935746]
+layout_mode = 2
+text = "EXIT"
+
+[node name="TitleMarginContainer" type="MarginContainer" parent="." unique_id=1556375071]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+theme = ExtResource("2_x3s7d")
+theme_override_constants/margin_top = 100
+
+[node name="GameNameLabel" type="Label" parent="TitleMarginContainer" unique_id=510933054]
+layout_mode = 2
+theme_override_font_sizes/font_size = 75
+text = "Knight Runner"
+
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=768792201]
+stream = ExtResource("3_x3s7d")
+
+[connection signal="pressed" from="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="LaunchButtonsMarginContainer/HBoxContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

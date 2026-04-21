@@ -14,10 +14,20 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Assignment3"
-run/main_scene="uid://dcr2ykfgeuei7"
+config/name="Knight Runner Prototype"
+run/main_scene="uid://dpvy7srpro8oc"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+SceneManager="*uid://j20v4cg7v8m1"
+SettingsManager="*uid://pig1j5olhmlq"
+AudioManager="*uid://b17sfwnps4lm6"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/scene_manager/plugin.cfg")
 
 [input]
 
