@@ -42,6 +42,10 @@ hide={
 ]
 }
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://Localization/translation.en.translation", "res://Localization/translation.fr.translation")
+
 [layer_names]
 
 2d_render/layer_1="Player"

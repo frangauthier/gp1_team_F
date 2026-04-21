@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://c568n1jsqqp1t"]
 
 [ext_resource type="FontFile" uid="uid://c1l63a8w230lh" path="res://Assets/Fonts/Bebas_Neue,Orbitron/Orbitron/Orbitron-VariableFont_wght.ttf" id="1_0arac"]
-[ext_resource type="StyleBox" uid="uid://x7dmnar7mrig" path="res://assets/button_hover.tres" id="1_xgdp2"]
+[ext_resource type="StyleBox" uid="uid://x7dmnar7mrig" path="res://Assets/button_hover.tres" id="1_xgdp2"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_d80jv"]
 color = Color(0, 0, 0, 0.59607846)
