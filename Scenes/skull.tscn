@@ -1,0 +1,49 @@
+[gd_scene load_steps=10 format=3 uid="uid://btp6kvkmqis1u"]
+
+[ext_resource type="Texture2D" uid="uid://dp4d6ufck32wm" path="res://Assets/Fire Skull/frame1.png" id="1_ot52h"]
+[ext_resource type="Texture2D" uid="uid://bkbaxdkoxc21r" path="res://Assets/Fire Skull/frame2.png" id="2_8o4ag"]
+[ext_resource type="Texture2D" uid="uid://bg6dshvsbfrmt" path="res://Assets/Fire Skull/frame3.png" id="3_5a5qj"]
+[ext_resource type="Texture2D" uid="uid://cprd0a0yaf32v" path="res://Assets/Fire Skull/frame4.png" id="4_lrbu0"]
+[ext_resource type="Texture2D" uid="uid://mecen3kntt7t" path="res://Assets/Fire Skull/frame5.png" id="5_6pkp8"]
+[ext_resource type="Texture2D" uid="uid://ds8hmsx3w7p4x" path="res://Assets/Fire Skull/frame6.png" id="6_gresf"]
+[ext_resource type="Texture2D" uid="uid://dt72wsxnq74rk" path="res://Assets/Fire Skull/frame7.png" id="7_tx4rw"]
+[ext_resource type="Texture2D" uid="uid://dvh00hfwkg40h" path="res://Assets/Fire Skull/frame8.png" id="8_bfvlm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jy6fi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ot52h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8o4ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5a5qj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lrbu0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6pkp8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gresf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tx4rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bfvlm")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 7.0
+}]
+
+[node name="skull" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_jy6fi")
+animation = &"idle_left"
+autoplay = "idle_left"
+frame_progress = 0.102807134

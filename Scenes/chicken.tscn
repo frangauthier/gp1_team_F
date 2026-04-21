@@ -1,0 +1,60 @@
+[gd_scene load_steps=9 format=3 uid="uid://dhla8638aptyj"]
+
+[ext_resource type="Texture2D" uid="uid://wftvxj0hpoc4" path="res://Assets/Flappy Chicken/chicken.png" id="1_245eq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jy3mo"]
+atlas = ExtResource("1_245eq")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7h841"]
+atlas = ExtResource("1_245eq")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jayuq"]
+atlas = ExtResource("1_245eq")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7ecu"]
+atlas = ExtResource("1_245eq")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaoqc"]
+atlas = ExtResource("1_245eq")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xftuy"]
+atlas = ExtResource("1_245eq")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_546ya"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jy3mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7h841")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jayuq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x7ecu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaoqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xftuy")
+}],
+"loop": true,
+"name": &"move_left",
+"speed": 5.0
+}]
+
+[node name="chicken" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_546ya")
+animation = &"move_left"
+autoplay = "move_left"
+frame_progress = 0.43839958
