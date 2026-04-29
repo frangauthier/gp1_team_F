@@ -52,6 +52,7 @@ locale/translations=PackedStringArray("res://Localization/translation.en.transla
 2d_render/layer_2="Environment"
 2d_physics/layer_1="Player"
 2d_physics/layer_2="Environment"
+2d_physics/layer_3="Enemy"
 
 [rendering]
 

@@ -303,7 +303,7 @@ texture = ExtResource("6_0f350")
 0:14/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_754fn"]
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 2
 sources/0 = SubResource("TileSetAtlasSource_8c0lf")
 
 [node name="Level" type="Node2D" unique_id=1787223005]
@@ -311,6 +311,7 @@ script = ExtResource("1_ha31o")
 
 [node name="Boundaries" type="StaticBody2D" parent="." unique_id=322232691]
 position = Vector2(524, 657)
+collision_layer = 2
 
 [node name="Floor" type="CollisionShape2D" parent="Boundaries" unique_id=430758630]
 shape = SubResource("WorldBoundaryShape2D_51e2h")

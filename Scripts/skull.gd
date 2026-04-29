@@ -55,3 +55,8 @@ func _process(delta: float) -> void:
 	# lifetime to auto-free
 	if life_time > 0 and elapsed > life_time:
 		queue_free()
+
+
+func _on_body_entered(body: CharacterBody2D) -> void:
+	print("collided with player")
+	queue_free()

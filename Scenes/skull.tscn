@@ -47,6 +47,7 @@ radius = 21.0
 height = 56.0
 
 [node name="Skull" type="Area2D" unique_id=1721246609]
+collision_layer = 4
 script = ExtResource("1_moowi")
 
 [node name="SkullSprite" type="AnimatedSprite2D" parent="." unique_id=223142258]
@@ -60,3 +61,5 @@ frame_progress = 0.42111874
 [node name="SkullCollisionShape2D" type="CollisionShape2D" parent="." unique_id=642687715]
 position = Vector2(-4, 15)
 shape = SubResource("CapsuleShape2D_vqigx")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=30 format=3 uid="uid://u1uctscehhle"]
+[gd_scene format=3 uid="uid://u1uctscehhle"]
 
 [ext_resource type="Script" uid="uid://c3o2ishrx0bhx" path="res://Scenes/knight.gd" id="1_23j0x"]
 [ext_resource type="Texture2D" uid="uid://3p5upvotoaeu" path="res://Assets/Terrible Knight/player-Idle.png" id="4_mm0tc"]
@@ -330,26 +330,24 @@ states/run/position = Vector2(386, 297)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_mm0tc"), "idle", "run", SubResource("AnimationNodeStateMachineTransition_wfgnv"), "run", "idle", SubResource("AnimationNodeStateMachineTransition_6bbg4"), "idle", "jump", SubResource("AnimationNodeStateMachineTransition_77tsj"), "jump", "idle", SubResource("AnimationNodeStateMachineTransition_hrqyj"), "idle", "crouch", SubResource("AnimationNodeStateMachineTransition_jddfi"), "crouch", "idle", SubResource("AnimationNodeStateMachineTransition_tsblf"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_5tnve"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_gg0x1")]
 graph_offset = Vector2(-156, -67)
 
-[node name="knight" type="CharacterBody2D"]
+[node name="knight" type="CharacterBody2D" unique_id=1858357050]
+collision_mask = 6
 script = ExtResource("1_23j0x")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=907323701]
 texture_filter = 1
 texture = ExtResource("4_mm0tc")
 hframes = 4
-frame = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2004385060]
 position = Vector2(2, 29)
 shape = SubResource("CapsuleShape2D_0xcsw")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_r2uub")
-}
-autoplay = "idle"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1817911533]
+libraries/ = SubResource("AnimationLibrary_r2uub")
+autoplay = &"idle"
 
-[node name="AnimationTree" type="AnimationTree" parent="."]
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1402736191]
 tree_root = SubResource("AnimationNodeStateMachine_wfgnv")
 anim_player = NodePath("../AnimationPlayer")
 parameters/conditions/is_attacking = false
