@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scenes/level.gd" id="1_ha31o"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="1_tumq0"]
 [ext_resource type="Texture2D" uid="uid://bg7cktvu5pngu" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-background.png" id="2_wqkje"]
+[ext_resource type="PackedScene" uid="uid://csyk3qxfxi0h0" path="res://Scenes/hound.tscn" id="5_0f350"]
 [ext_resource type="Texture2D" uid="uid://d2yj1vtjprxbk" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-tileset.png" id="6_0f350"]
 [ext_resource type="PackedScene" uid="uid://dhla8638aptyj" path="res://Scenes/chicken.tscn" id="7_8c0lf"]
-[ext_resource type="PackedScene" uid="uid://btp6kvkmqis1u" path="res://Scenes/skull.tscn" id="10_qxfql"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_51e2h"]
 
@@ -309,26 +309,32 @@ sources/0 = SubResource("TileSetAtlasSource_8c0lf")
 [node name="Level" type="Node2D" unique_id=1787223005]
 script = ExtResource("1_ha31o")
 
-[node name="Boundaries" type="StaticBody2D" parent="." unique_id=322232691]
-position = Vector2(524, 657)
-collision_layer = 2
+[node name="Boundaries" type="Node2D" parent="." unique_id=133552373]
 
-[node name="Floor" type="CollisionShape2D" parent="Boundaries" unique_id=430758630]
+[node name="FloorAndCeiling" type="StaticBody2D" parent="Boundaries" unique_id=322232691]
+position = Vector2(524, 657)
+collision_layer = 16
+
+[node name="Floor" type="CollisionShape2D" parent="Boundaries/FloorAndCeiling" unique_id=430758630]
 shape = SubResource("WorldBoundaryShape2D_51e2h")
 
-[node name="Start" type="CollisionShape2D" parent="Boundaries" unique_id=696069015]
+[node name="Top" type="CollisionShape2D" parent="Boundaries/FloorAndCeiling" unique_id=813270478]
+position = Vector2(27, -653)
+rotation = -3.1351326
+shape = SubResource("WorldBoundaryShape2D_51e2h")
+
+[node name="StartAndEnd" type="StaticBody2D" parent="Boundaries" unique_id=360720751]
+position = Vector2(524, 657)
+collision_layer = 8
+
+[node name="Start" type="CollisionShape2D" parent="Boundaries/StartAndEnd" unique_id=2096761512]
 position = Vector2(-521, -340)
 rotation = 1.5702593
 shape = SubResource("WorldBoundaryShape2D_51e2h")
 
-[node name="End" type="CollisionShape2D" parent="Boundaries" unique_id=2002090278]
+[node name="End" type="CollisionShape2D" parent="Boundaries/StartAndEnd" unique_id=339607606]
 position = Vector2(1394, -346.00006)
 rotation = -1.5622404
-shape = SubResource("WorldBoundaryShape2D_51e2h")
-
-[node name="Top" type="CollisionShape2D" parent="Boundaries" unique_id=813270478]
-position = Vector2(27, -653)
-rotation = -3.1351326
 shape = SubResource("WorldBoundaryShape2D_51e2h")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=2132400120]
@@ -344,18 +350,22 @@ tile_set = SubResource("TileSet_754fn")
 
 [node name="AnimatedSprites" type="Node2D" parent="." unique_id=1421428371]
 
-[node name="skull" parent="AnimatedSprites" unique_id=2036331369 instance=ExtResource("10_qxfql")]
-position = Vector2(1201, 232)
-
 [node name="chicken" parent="AnimatedSprites" unique_id=267826327 instance=ExtResource("7_8c0lf")]
 position = Vector2(626, 629)
 scale = Vector2(1.5, 1.5)
 frame = 4
 frame_progress = 0.89823586
 
+[node name="Hound" parent="AnimatedSprites" unique_id=36335611 instance=ExtResource("5_0f350")]
+position = Vector2(1744, 606)
+
+[node name="Hound2" parent="AnimatedSprites" unique_id=756507866 instance=ExtResource("5_0f350")]
+position = Vector2(1434, 322)
+
 [node name="Knight" parent="." unique_id=1778468478 instance=ExtResource("1_tumq0")]
-position = Vector2(385, 6)
+position = Vector2(359, 3)
 scale = Vector2(2, 2)
+collision_mask = 30
 
 [node name="Camera2D" type="Camera2D" parent="Knight" unique_id=1573655276]
 position = Vector2(1.5, 28.5)
@@ -436,5 +446,6 @@ theme_override_font_sizes/font_size = 12
 text = "Hide/Show Menu: H"
 
 [node name="SpawnSkullTimer" type="Timer" parent="." unique_id=1700141978]
+wait_time = 5.0
 
 [connection signal="timeout" from="SpawnSkullTimer" to="." method="_on_spawn_skull_timer_timeout"]

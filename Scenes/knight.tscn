@@ -330,7 +330,7 @@ states/run/position = Vector2(386, 297)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_mm0tc"), "idle", "run", SubResource("AnimationNodeStateMachineTransition_wfgnv"), "run", "idle", SubResource("AnimationNodeStateMachineTransition_6bbg4"), "idle", "jump", SubResource("AnimationNodeStateMachineTransition_77tsj"), "jump", "idle", SubResource("AnimationNodeStateMachineTransition_hrqyj"), "idle", "crouch", SubResource("AnimationNodeStateMachineTransition_jddfi"), "crouch", "idle", SubResource("AnimationNodeStateMachineTransition_tsblf"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_5tnve"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_gg0x1")]
 graph_offset = Vector2(-156, -67)
 
-[node name="knight" type="CharacterBody2D" unique_id=1858357050]
+[node name="knight" type="CharacterBody2D" unique_id=1858357050 groups=["player"]]
 collision_mask = 6
 script = ExtResource("1_23j0x")
 

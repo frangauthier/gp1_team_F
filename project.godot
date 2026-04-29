@@ -29,6 +29,10 @@ AudioManager="*uid://b17sfwnps4lm6"
 
 enabled=PackedStringArray("res://addons/scene_manager/plugin.cfg")
 
+[global_group]
+
+player=""
+
 [input]
 
 attack={
@@ -53,6 +57,8 @@ locale/translations=PackedStringArray("res://Localization/translation.en.transla
 2d_physics/layer_1="Player"
 2d_physics/layer_2="Environment"
 2d_physics/layer_3="Enemy"
+2d_physics/layer_4="Start and End"
+2d_physics/layer_5="Floor and Ceiling"
 
 [rendering]
 

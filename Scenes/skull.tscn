@@ -50,7 +50,7 @@ height = 56.0
 collision_layer = 4
 script = ExtResource("1_moowi")
 
-[node name="SkullSprite" type="AnimatedSprite2D" parent="." unique_id=223142258]
+[node name="SkullAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=223142258]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_jy6fi")
 animation = &"idle_left"

@@ -2,25 +2,28 @@ extends Area2D
 
 
 @export var speed = 300.0
-@export var sway_amplitude = 48.0
-@export var sway_frequency = 6.0
+@export var sway_amplitude = 30.0
+@export var sway_frequency = 3.0
 @export var life_time = 10.0
-@export var homing_strength = 0.05
+
 
 var direction = Vector2.ZERO
 var launched = false
 var t = 0.0
 var elapsed = 0.0
 var base_position = Vector2.ZERO
+var player: Node2D = null
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	set_process(false)
-	$SkullSprite.play("idle_left")
+	$SkullAnimatedSprite2D.play("idle_left")
 
-func launch(player_position: Vector2) -> void:
+func launch(player_node: Node2D) -> void:
+	player = player_node
 	base_position = global_position
-	direction = (player_position - global_position).normalized()
+	direction = (player.global_position - global_position).normalized()
+	
 	t = 0.0
 	elapsed = 0.0
 	launched = true
@@ -34,12 +37,6 @@ func _process(delta: float) -> void:
 	
 	t += delta
 	elapsed += delta
-
-	# find player position
-	var player = $"../../Knight"
-	if player and homing_strength > 0:
-		var desired_direction = (player.global_position - base_position).normalized()
-		direction = direction.lerp(desired_direction, homing_strength)
 
 	# moving forward
 	base_position += direction * speed * delta
@@ -58,5 +55,5 @@ func _process(delta: float) -> void:
 
 
 func _on_body_entered(body: CharacterBody2D) -> void:
-	print("collided with player")
+	print("skull collided with player")
 	queue_free()
