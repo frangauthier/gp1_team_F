@@ -345,8 +345,6 @@ tile_set = SubResource("TileSet_754fn")
 
 [node name="skull" parent="AnimatedSprites" unique_id=2036331369 instance=ExtResource("10_qxfql")]
 position = Vector2(1201, 232)
-autoplay = "move_left"
-frame_progress = 0.0
 
 [node name="chicken" parent="AnimatedSprites" unique_id=267826327 instance=ExtResource("7_8c0lf")]
 position = Vector2(626, 629)
@@ -435,3 +433,7 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 12
 text = "Hide/Show Menu: H"
+
+[node name="SpawnSkullTimer" type="Timer" parent="." unique_id=1700141978]
+
+[connection signal="timeout" from="SpawnSkullTimer" to="." method="_on_spawn_skull_timer_timeout"]
