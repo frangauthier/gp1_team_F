@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://p3fe72h8xu0p"]
 
-[ext_resource type="Script" uid="uid://b1km38u1537fw" path="res://Scenes/settings_menu.gd" id="1_6tkwt"]
+[ext_resource type="Script" uid="uid://b1km38u1537fw" path="res://Scripts/settings_menu.gd" id="1_6tkwt"]
 [ext_resource type="AudioStream" uid="uid://hb2dnxw7wedr" path="res://Assets/time_for_adventure.mp3" id="1_ubk2r"]
 [ext_resource type="AudioStream" uid="uid://bjfvjposorqod" path="res://Assets/coin.wav" id="2_6tkwt"]
-[ext_resource type="Theme" uid="uid://c568n1jsqqp1t" path="res://assets/main_theme.tres" id="2_fblli"]
+[ext_resource type="Theme" uid="uid://c568n1jsqqp1t" path="res://Assets/main_theme.tres" id="2_fblli"]
 
 [node name="MainMenu" type="CanvasLayer" unique_id=1097883750]
 script = ExtResource("1_6tkwt")

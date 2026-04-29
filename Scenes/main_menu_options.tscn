@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dsew55joikow0"]
 
-[ext_resource type="Script" uid="uid://cuets3udu0vmv" path="res://Scenes/main_menu_options.gd" id="1_g3qy7"]
-[ext_resource type="Theme" path="res://assets/main_theme.tres" id="2_x3s7d"]
+[ext_resource type="Script" uid="uid://cuets3udu0vmv" path="res://Scripts/main_menu_options.gd" id="1_g3qy7"]
+[ext_resource type="Theme" uid="uid://c568n1jsqqp1t" path="res://assets/main_theme.tres" id="2_x3s7d"]
 [ext_resource type="AudioStream" uid="uid://bjfvjposorqod" path="res://Assets/coin.wav" id="3_x3s7d"]
 
 [node name="main_menu_options" type="CanvasLayer" unique_id=1307044737]

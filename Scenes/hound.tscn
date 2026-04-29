@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://csyk3qxfxi0h0"]
 
-[ext_resource type="Script" uid="uid://cyvjxq7awp1n4" path="res://Scenes/hound.gd" id="1_3orfm"]
+[ext_resource type="Script" uid="uid://cyvjxq7awp1n4" path="res://Scripts/hound.gd" id="1_3orfm"]
 [ext_resource type="Texture2D" uid="uid://c7jn7di0p6m32" path="res://Assets/Hell Hound/Spritesheets/hell-hound-run.png" id="1_774a7"]
 [ext_resource type="Texture2D" uid="uid://b1fiwdnlhqrkh" path="res://Assets/Hell Hound/Spritesheets/hell-hound-idle.png" id="2_tpyp3"]
 
@@ -130,10 +130,12 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_774a7"]
-radius = 8.5
-height = 25.0
+radius = 4.5
+height = 21.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tpyp3"]
+radius = 5.5
+height = 24.0
 
 [node name="Hound" type="CharacterBody2D" unique_id=36335611]
 texture_filter = 1
@@ -145,7 +147,7 @@ script = ExtResource("1_3orfm")
 [node name="HoundAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1459853429]
 sprite_frames = SubResource("SpriteFrames_855k8")
 animation = &"idle"
-frame_progress = 0.8467603
+frame_progress = 0.088466026
 
 [node name="HoundCollisionShape2D" type="CollisionShape2D" parent="." unique_id=984895017]
 position = Vector2(-1.5, 13)

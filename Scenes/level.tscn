@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dcr2ykfgeuei7"]
 
-[ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scenes/level.gd" id="1_ha31o"]
+[ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scripts/level.gd" id="1_ha31o"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="1_tumq0"]
 [ext_resource type="Texture2D" uid="uid://bg7cktvu5pngu" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-background.png" id="2_wqkje"]
 [ext_resource type="PackedScene" uid="uid://csyk3qxfxi0h0" path="res://Scenes/hound.tscn" id="5_0f350"]

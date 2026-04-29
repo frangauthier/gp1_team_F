@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://u1uctscehhle"]
 
-[ext_resource type="Script" uid="uid://c3o2ishrx0bhx" path="res://Scenes/knight.gd" id="1_23j0x"]
+[ext_resource type="Script" uid="uid://c3o2ishrx0bhx" path="res://Scripts/knight.gd" id="1_23j0x"]
 [ext_resource type="Texture2D" uid="uid://3p5upvotoaeu" path="res://Assets/Terrible Knight/player-Idle.png" id="4_mm0tc"]
 [ext_resource type="Texture2D" uid="uid://dqjmsqas3x8ue" path="res://Assets/Terrible Knight/player-Crouch.png" id="5_mm0tc"]
 [ext_resource type="Texture2D" uid="uid://vfbnkxa8a3sx" path="res://Assets/Terrible Knight/player-Jump.png" id="6_wfgnv"]
@@ -338,6 +338,7 @@ script = ExtResource("1_23j0x")
 texture_filter = 1
 texture = ExtResource("4_mm0tc")
 hframes = 4
+frame = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2004385060]
 position = Vector2(2, 29)
