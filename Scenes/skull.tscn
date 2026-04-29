@@ -1,5 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://btp6kvkmqis1u"]
+[gd_scene format=3 uid="uid://btp6kvkmqis1u"]
 
+[ext_resource type="Script" uid="uid://bsv3x3x68kvuc" path="res://Scripts/skull.gd" id="1_moowi"]
 [ext_resource type="Texture2D" uid="uid://dp4d6ufck32wm" path="res://Assets/Fire Skull/frame1.png" id="1_ot52h"]
 [ext_resource type="Texture2D" uid="uid://bkbaxdkoxc21r" path="res://Assets/Fire Skull/frame2.png" id="2_8o4ag"]
 [ext_resource type="Texture2D" uid="uid://bg6dshvsbfrmt" path="res://Assets/Fire Skull/frame3.png" id="3_5a5qj"]
@@ -41,9 +42,21 @@ animations = [{
 "speed": 7.0
 }]
 
-[node name="skull" type="AnimatedSprite2D"]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vqigx"]
+radius = 21.0
+height = 56.0
+
+[node name="Skull" type="Area2D" unique_id=1721246609]
+script = ExtResource("1_moowi")
+
+[node name="SkullSprite" type="AnimatedSprite2D" parent="." unique_id=223142258]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_jy6fi")
 animation = &"idle_left"
 autoplay = "idle_left"
-frame_progress = 0.102807134
+frame = 4
+frame_progress = 0.42111874
+
+[node name="SkullCollisionShape2D" type="CollisionShape2D" parent="." unique_id=642687715]
+position = Vector2(-4, 15)
+shape = SubResource("CapsuleShape2D_vqigx")
