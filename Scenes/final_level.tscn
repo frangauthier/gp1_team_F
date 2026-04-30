@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://2p0vl7un2g6q"]
+
+[ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="1_lr3dp"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mu3l5"]
+
+[node name="finalLevel" type="Node2D" unique_id=1902895326]
+
+[node name="Boundaries" type="Node2D" parent="." unique_id=337909521]
+
+[node name="FloorAndCeiling" type="StaticBody2D" parent="Boundaries" unique_id=1359418651]
+position = Vector2(524, 657)
+collision_layer = 16
+
+[node name="Floor" type="CollisionShape2D" parent="Boundaries/FloorAndCeiling" unique_id=927728210]
+shape = SubResource("WorldBoundaryShape2D_mu3l5")
+
+[node name="Top" type="CollisionShape2D" parent="Boundaries/FloorAndCeiling" unique_id=1306548262]
+position = Vector2(27, -653)
+rotation = -3.1351326
+shape = SubResource("WorldBoundaryShape2D_mu3l5")
+
+[node name="StartAndEnd" type="StaticBody2D" parent="Boundaries" unique_id=1170601510]
+position = Vector2(524, 657)
+collision_layer = 8
+
+[node name="Start" type="CollisionShape2D" parent="Boundaries/StartAndEnd" unique_id=581485300]
+position = Vector2(-521, -340)
+rotation = 1.5702593
+shape = SubResource("WorldBoundaryShape2D_mu3l5")
+
+[node name="End" type="CollisionShape2D" parent="Boundaries/StartAndEnd" unique_id=461656212]
+position = Vector2(2500, -346)
+rotation = -1.5622404
+shape = SubResource("WorldBoundaryShape2D_mu3l5")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=2040490359]
+repeat_times = 3
+
+[node name="Background" type="Sprite2D" parent="Parallax2D" unique_id=1696832077]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=353634636]
+
+[node name="Knight" parent="." unique_id=1858357050 instance=ExtResource("1_lr3dp")]
+position = Vector2(359, 3)
+scale = Vector2(2, 2)
+collision_mask = 30
+
+[node name="Camera2D" type="Camera2D" parent="Knight" unique_id=1391209859]
+position = Vector2(1.5, 28.5)
+limit_left = 0
+limit_top = 0
+limit_right = 3000
+limit_bottom = 700

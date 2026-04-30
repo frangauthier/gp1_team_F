@@ -1,16 +1,16 @@
 [gd_scene format=4 uid="uid://dcr2ykfgeuei7"]
 
-[ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scripts/level.gd" id="1_ha31o"]
-[ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="1_tumq0"]
-[ext_resource type="Texture2D" uid="uid://bg7cktvu5pngu" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-background.png" id="2_wqkje"]
-[ext_resource type="PackedScene" uid="uid://csyk3qxfxi0h0" path="res://Scenes/hound.tscn" id="5_0f350"]
-[ext_resource type="Texture2D" uid="uid://d2yj1vtjprxbk" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-tileset.png" id="6_0f350"]
-[ext_resource type="PackedScene" uid="uid://dhla8638aptyj" path="res://Scenes/chicken.tscn" id="7_8c0lf"]
+[ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scripts/level.gd" id="1_p1f1o"]
+[ext_resource type="Texture2D" uid="uid://bg7cktvu5pngu" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-background.png" id="2_ys4pu"]
+[ext_resource type="Texture2D" uid="uid://d2yj1vtjprxbk" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-tileset.png" id="3_h2ono"]
+[ext_resource type="PackedScene" uid="uid://dhla8638aptyj" path="res://Scenes/chicken.tscn" id="4_on4kn"]
+[ext_resource type="PackedScene" uid="uid://csyk3qxfxi0h0" path="res://Scenes/hound.tscn" id="5_70gml"]
+[ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="6_8va2t"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_51e2h"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8c0lf"]
-texture = ExtResource("6_0f350")
+texture = ExtResource("3_h2ono")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -307,7 +307,7 @@ physics_layer_0/collision_layer = 2
 sources/0 = SubResource("TileSetAtlasSource_8c0lf")
 
 [node name="Level" type="Node2D" unique_id=1787223005]
-script = ExtResource("1_ha31o")
+script = ExtResource("1_p1f1o")
 
 [node name="Boundaries" type="Node2D" parent="." unique_id=133552373]
 
@@ -333,15 +333,19 @@ rotation = 1.5702593
 shape = SubResource("WorldBoundaryShape2D_51e2h")
 
 [node name="End" type="CollisionShape2D" parent="Boundaries/StartAndEnd" unique_id=339607606]
-position = Vector2(1394, -346.00006)
+position = Vector2(2500, -346)
 rotation = -1.5622404
 shape = SubResource("WorldBoundaryShape2D_51e2h")
 
-[node name="Background" type="Sprite2D" parent="." unique_id=2132400120]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=2092245745]
+repeat_size = Vector2(1920, 0)
+repeat_times = 3
+
+[node name="Background" type="Sprite2D" parent="Parallax2D" unique_id=2132400120]
 texture_filter = 1
 position = Vector2(984, 343.00003)
 scale = Vector2(2.0450964, 2.2549908)
-texture = ExtResource("2_wqkje")
+texture = ExtResource("2_ys4pu")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1696395873]
 position = Vector2(561, 269)
@@ -350,19 +354,19 @@ tile_set = SubResource("TileSet_754fn")
 
 [node name="AnimatedSprites" type="Node2D" parent="." unique_id=1421428371]
 
-[node name="chicken" parent="AnimatedSprites" unique_id=267826327 instance=ExtResource("7_8c0lf")]
+[node name="chicken" parent="AnimatedSprites" unique_id=267826327 instance=ExtResource("4_on4kn")]
 position = Vector2(626, 629)
 scale = Vector2(1.5, 1.5)
 frame = 4
 frame_progress = 0.89823586
 
-[node name="Hound" parent="AnimatedSprites" unique_id=36335611 instance=ExtResource("5_0f350")]
+[node name="Hound" parent="AnimatedSprites" unique_id=36335611 instance=ExtResource("5_70gml")]
 position = Vector2(1744, 606)
 
-[node name="Hound2" parent="AnimatedSprites" unique_id=756507866 instance=ExtResource("5_0f350")]
+[node name="Hound2" parent="AnimatedSprites" unique_id=756507866 instance=ExtResource("5_70gml")]
 position = Vector2(1434, 322)
 
-[node name="Knight" parent="." unique_id=1778468478 instance=ExtResource("1_tumq0")]
+[node name="Knight" parent="." unique_id=1778468478 instance=ExtResource("6_8va2t")]
 position = Vector2(359, 3)
 scale = Vector2(2, 2)
 collision_mask = 30
@@ -371,7 +375,7 @@ collision_mask = 30
 position = Vector2(1.5, 28.5)
 limit_left = 0
 limit_top = 0
-limit_right = 1920
+limit_right = 3000
 limit_bottom = 700
 
 [node name="UI" type="Control" parent="." unique_id=827583735]
