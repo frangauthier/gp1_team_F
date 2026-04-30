@@ -1,8 +1,11 @@
 extends CharacterBody2D
 
+signal health_changed(current_health)
 
 const SPEED = 400.0
 const JUMP_VELOCITY = -450.0
+
+var health = 3
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -56,3 +59,10 @@ func is_crouching() -> bool:
 		return true
 	else:
 		return false
+		
+func heal(increase):
+	if health == 3:
+		return
+	health = increase
+	health_changed.emit(health)
+	print(health)
