@@ -2,8 +2,8 @@ extends CharacterBody2D
 
 signal health_changed(current_health)
 
-const SPEED = 400.0
-const JUMP_VELOCITY = -450.0
+var SPEED = 400.0
+var JUMP_VELOCITY = -450.0
 
 var health = 3
 
@@ -66,3 +66,9 @@ func heal(increase):
 	health = increase
 	health_changed.emit(health)
 	print(health)
+
+func boost(jumping, speed):
+	JUMP_VELOCITY = jumping
+	SPEED = speed
+	print(SPEED)
+	print(JUMP_VELOCITY)
