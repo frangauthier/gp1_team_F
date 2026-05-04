@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var life_time = 10.0
-@export var speed = 400.0
+@export var speed = 300.0
 @export var detection_range = 300.0
 @export var gravity: float = 980.0
 

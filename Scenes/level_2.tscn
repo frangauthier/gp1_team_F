@@ -2,9 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://bo2plmufht6fl" path="res://Assets/orig.png" id="1_12fag"]
 [ext_resource type="PackedScene" uid="uid://b86y35eew6j7i" path="res://Scenes/snake.tscn" id="2_1q6tm"]
-[ext_resource type="Script" uid="uid://0k3h4j6wq7k2p" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
 [ext_resource type="Texture2D" uid="uid://dcd41f4hnswa3" path="res://Assets/Floor Tiles2.png" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="3_v36qu"]
+[ext_resource type="Script" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_cggpd"]
 
@@ -1193,11 +1193,12 @@ collision_visibility_mode = 2
 
 [node name="Snake" parent="." unique_id=1796582859 instance=ExtResource("2_1q6tm")]
 position = Vector2(641, 617)
+scale = Vector2(-1, 1)
 
-[node name="SnakeSpawner" type="Node2D" parent="."]
+[node name="SnakeSpawner" type="Node2D" parent="." unique_id=1918750545]
 script = ExtResource("4_snake_spawner")
 
-[node name="SpawnSnakeTimer" type="Timer" parent="SnakeSpawner"]
+[node name="SpawnSnakeTimer" type="Timer" parent="SnakeSpawner" unique_id=1660339588]
 wait_time = 6.0
 
 [node name="Knight" parent="." unique_id=1858357050 instance=ExtResource("3_v36qu")]
