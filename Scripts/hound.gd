@@ -52,6 +52,7 @@ func check_for_player() -> void:
 func start_running() -> void:
 	is_running = true
 	$HoundAnimatedSprite2D.play("run")
+	$GrowlSFX.play()
 	
 	# determine direction from player position
 	if player.global_position.x > global_position.x:

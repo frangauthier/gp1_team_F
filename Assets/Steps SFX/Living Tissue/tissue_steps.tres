@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://bmqnsp8cb7b81"]
+
+[ext_resource type="AudioStream" uid="uid://dogy6e3k0xdu0" path="res://Assets/Steps SFX/Living Tissue/squish_01.mp3" id="1_e7c7k"]
+[ext_resource type="AudioStream" uid="uid://cskxlbepv8vgk" path="res://Assets/Steps SFX/Living Tissue/squish_02.mp3" id="2_dr0ei"]
+[ext_resource type="AudioStream" uid="uid://b84jtexbgp5ep" path="res://Assets/Steps SFX/Living Tissue/squish_03.mp3" id="3_7gcnl"]
+[ext_resource type="AudioStream" uid="uid://7t68rv7bkocw" path="res://Assets/Steps SFX/Living Tissue/squish_04.mp3" id="4_5ki5b"]
+
+[resource]
+streams_count = 4
+stream_0/stream = ExtResource("1_e7c7k")
+stream_1/stream = ExtResource("2_dr0ei")
+stream_2/stream = ExtResource("3_7gcnl")
+stream_3/stream = ExtResource("4_5ki5b")

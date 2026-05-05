@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cyvjxq7awp1n4" path="res://Scripts/hound.gd" id="1_3orfm"]
 [ext_resource type="Texture2D" uid="uid://c7jn7di0p6m32" path="res://Assets/Hell Hound/Spritesheets/hell-hound-run.png" id="1_774a7"]
 [ext_resource type="Texture2D" uid="uid://b1fiwdnlhqrkh" path="res://Assets/Hell Hound/Spritesheets/hell-hound-idle.png" id="2_tpyp3"]
+[ext_resource type="AudioStream" uid="uid://bl40tmsdar3hc" path="res://Assets/Dog SFX/dog-growl.ogg" id="4_db7m0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_855k8"]
 atlas = ExtResource("2_tpyp3")
@@ -137,7 +138,7 @@ height = 21.0
 radius = 5.5
 height = 24.0
 
-[node name="Hound" type="CharacterBody2D" unique_id=36335611]
+[node name="Hound" type="CharacterBody2D" unique_id=1873346351]
 texture_filter = 1
 scale = Vector2(2, 2)
 collision_layer = 4
@@ -160,5 +161,9 @@ shape = SubResource("CapsuleShape2D_774a7")
 position = Vector2(-1.5, 13)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_tpyp3")
+
+[node name="GrowlSFX" type="AudioStreamPlayer2D" parent="." unique_id=1376307190]
+stream = ExtResource("4_db7m0")
+volume_db = 10.0
 
 [connection signal="body_entered" from="HoundHitbox" to="." method="_on_hound_hitbox_body_entered"]
