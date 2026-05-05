@@ -1,22 +1,25 @@
-[gd_scene format=3 uid="uid://b45gtxyg5fwke"]
+[gd_scene format=3 uid="uid://b5kwilao7u7ty"]
 
 [ext_resource type="Texture2D" uid="uid://ri34p6ryaofv" path="res://Assets/potion.png" id="1_4l8vr"]
-[ext_resource type="Script" uid="uid://bqvp1dsfbaw0o" path="res://Scripts/potion.gd" id="1_nymo1"]
+[ext_resource type="Script" uid="uid://igrowo51mj24" path="res://Scripts/boost.gd" id="1_nymo1"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nymo1"]
-height = 28.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4l8vr"]
+height = 26.0
 
-[node name="Potion" type="Area2D" unique_id=1138170355]
+[node name="Potion" type="Area2D" unique_id=1361228841]
+collision_layer = 33
 script = ExtResource("1_nymo1")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=943755582]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=174797390]
 texture_filter = 1
-position = Vector2(2, 0)
+position = Vector2(0.6, 0)
 texture = ExtResource("1_4l8vr")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=825694538]
-texture_filter = 1
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_nymo1")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=280623043]
+shape = SubResource("CapsuleShape2D_4l8vr")
+
+[node name="Timer" type="Timer" parent="." unique_id=177718796]
+wait_time = 5.0
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b45gtxyg5fwke"]
+
+[ext_resource type="Script" uid="uid://bqvp1dsfbaw0o" path="res://Scripts/potion.gd" id="1_x2j4u"]
+[ext_resource type="Texture2D" uid="uid://ddf4e67eqmlqc" path="res://Assets/heart.png" id="2_p1bkh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nymo1"]
+radius = 8.0
+height = 16.0
+
+[node name="HeartPotion" type="Area2D" unique_id=1138170355]
+script = ExtResource("1_x2j4u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=943755582]
+texture_filter = 1
+position = Vector2(2, 0)
+scale = Vector2(0.03, 0.03)
+texture = ExtResource("2_p1bkh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=825694538]
+texture_filter = 1
+position = Vector2(2, 0)
+shape = SubResource("CapsuleShape2D_nymo1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

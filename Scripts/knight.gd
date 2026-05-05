@@ -6,8 +6,8 @@ extends CharacterBody2D
 
 signal health_changed(current_health)
 
-const SPEED = 400.0
-const JUMP_VELOCITY = -460.0
+var SPEED = 400.0
+var JUMP_VELOCITY = -460.0
 const FOOTSTEP_INTERVAL = 0.45  # Time between footsteps in seconds
 
 var health = 3
@@ -105,3 +105,9 @@ func take_damage():
 		health_changed.emit(health)
 		last_damage_time = current_time
 		print("Player took damage! Health: ", health)
+
+func boost(jumping, speed):
+	JUMP_VELOCITY = jumping
+	SPEED = speed
+	print(SPEED)
+	print(JUMP_VELOCITY)

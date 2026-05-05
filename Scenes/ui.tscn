@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dbhssukbah2hj"]
+
+[ext_resource type="Texture2D" uid="uid://ddf4e67eqmlqc" path="res://Assets/heart.png" id="1_jxero"]
+
+[node name="UI" type="Control" unique_id=863959196]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99848175, 1.5246234)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=554755593]
+
+[node name="HeartsMarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=490533303]
+offset_right = 2808.0
+offset_bottom = 1046.0
+scale = Vector2(0.050096717, 0.049807098)
+theme_override_constants/margin_left = 400
+theme_override_constants/margin_top = 400
+
+[node name="HeartHBoxContainer" type="HBoxContainer" parent="CanvasLayer/HeartsMarginContainer" unique_id=455300644]
+layout_mode = 2
+
+[node name="Heart1" type="TextureRect" parent="CanvasLayer/HeartsMarginContainer/HeartHBoxContainer" unique_id=310301239]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_jxero")
+
+[node name="Heart2" type="TextureRect" parent="CanvasLayer/HeartsMarginContainer/HeartHBoxContainer" unique_id=1467264953]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_jxero")
+
+[node name="Heart3" type="TextureRect" parent="CanvasLayer/HeartsMarginContainer/HeartHBoxContainer" unique_id=544736029]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_jxero")
+
+[node name="TimeMarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=237729521]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 40
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/TimeMarginContainer" unique_id=1869477415]
+layout_mode = 2
+
+[node name="TimeRemainingLabel" type="Label" parent="CanvasLayer/TimeMarginContainer/HBoxContainer" unique_id=2077566346]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Time Remaining:"
+
+[node name="TimeLabel" type="Label" parent="CanvasLayer/TimeMarginContainer/HBoxContainer" unique_id=1635382444]
+layout_mode = 2

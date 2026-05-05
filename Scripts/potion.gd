@@ -13,6 +13,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.has_method("heal"):
-		body.heal(4)
+		body.heal(3)
 	queue_free()
 	

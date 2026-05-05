@@ -346,7 +346,7 @@ graph_offset = Vector2(-156, -67)
 radius = 9.0
 
 [node name="knight" type="CharacterBody2D" unique_id=1858357050 groups=["player"]]
-collision_mask = 6
+collision_mask = 38
 script = ExtResource("1_23j0x")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=907323701]
