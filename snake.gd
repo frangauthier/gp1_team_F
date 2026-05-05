@@ -1,6 +1,5 @@
 extends CharacterBody2D
 
-@export var life_time = 10.0
 @export var speed = 300.0
 @export var detection_range = 300.0
 @export var gravity: float = 980.0
@@ -10,7 +9,6 @@ extends CharacterBody2D
 var player: Node2D = null
 var is_running = false
 var run_direction = 0 # -1 = left, 1 = right
-var elapsed = 0.0
 
 
 # Called when the node enters the scene tree for the first time.
@@ -40,12 +38,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = 0.0
 	
-	elapsed += delta
 	move_and_slide()
-	
-	if life_time > 0 and elapsed > life_time:
-		print("cleared snake")
-		queue_free()
 		
 func check_for_player() -> void:
 	if not player:
