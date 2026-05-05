@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://ds8hmsx3w7p4x" path="res://Assets/Fire Skull/frame6.png" id="6_gresf"]
 [ext_resource type="Texture2D" uid="uid://dt72wsxnq74rk" path="res://Assets/Fire Skull/frame7.png" id="7_tx4rw"]
 [ext_resource type="Texture2D" uid="uid://dvh00hfwkg40h" path="res://Assets/Fire Skull/frame8.png" id="8_bfvlm"]
+[ext_resource type="AudioStream" uid="uid://v1m1il0ja3qp" path="res://Assets/Explosion SFX/8bit_bomb_explosion.wav" id="11_mvu15"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7y606"]
 atlas = ExtResource("2_7y606")
@@ -116,5 +117,8 @@ autoplay = "idle_left"
 [node name="SkullCollisionShape2D" type="CollisionShape2D" parent="." unique_id=642687715]
 position = Vector2(1, -8)
 shape = SubResource("CapsuleShape2D_vqigx")
+
+[node name="ExplodeSFX" type="AudioStreamPlayer2D" parent="." unique_id=1335074329]
+stream = ExtResource("11_mvu15")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
