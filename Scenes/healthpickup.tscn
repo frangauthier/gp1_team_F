@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://b45gtxyg5fwke"]
+[gd_scene format=3 uid="uid://d0ku1typs0o3m"]
 
 [ext_resource type="Script" uid="uid://bqvp1dsfbaw0o" path="res://Scripts/potion.gd" id="1_x2j4u"]
 [ext_resource type="Texture2D" uid="uid://ddf4e67eqmlqc" path="res://Assets/heart.png" id="2_p1bkh"]
