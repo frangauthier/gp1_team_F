@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://b86y35eew6j7i"]
+
+[ext_resource type="Script" uid="uid://c3lgc2dsd511v" path="res://snake.gd" id="1_pox6b"]
+[ext_resource type="Texture2D" uid="uid://c7574juus828m" path="res://Assets/PixelSnakes_Free_Carysaurus/SnakeBrown-Walk.png" id="2_rku0m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmvgn"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnn8g"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p48en"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6tu6o"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1exp"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lpoka"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjxvt"]
+atlas = ExtResource("2_rku0m")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sf0t3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmvgn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnn8g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p48en")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6tu6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1exp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lpoka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rjxvt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Snake" type="CharacterBody2D" unique_id=1796582859]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_pox6b")
+
+[node name="SnakeSprite2D" type="AnimatedSprite2D" parent="." unique_id=968216352]
+position = Vector2(-1, -4)
+scale = Vector2(2.125, 1.8125)
+sprite_frames = SubResource("SpriteFrames_sf0t3")
+autoplay = "default"
+frame_progress = 0.058047257
+flip_h = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=891998792]
+position = Vector2(-0.47537613, -3.238636)
+scale = Vector2(-1.951, 1.648)
+polygon = PackedVector2Array(-15, 16, 11, 15, 15, 8, 12, 4, 6, 0, 14, 1, 17, -3, 5, -6, -2, -3, 2, 5, 5, 9, 2, 11, -16, 13)
+
+[node name="SnakeHitbox" type="Area2D" parent="." unique_id=1609314240]
+
+[node name="SnakeHitboxShape" type="CollisionPolygon2D" parent="SnakeHitbox" unique_id=1622478914]
+scale = Vector2(-1.951, 1.648)
+skew = 0.08028515
+polygon = PackedVector2Array(-15, 16, 11, 15, 15, 8, 12, 4, 6, 0, 14, 1, 17, -3, 5, -6, -2, -3, 2, 5, 5, 9, 2, 11, -16, 13)
+
+[connection signal="body_entered" from="SnakeHitbox" to="." method="_on_snake_hitbox_body_entered"]
