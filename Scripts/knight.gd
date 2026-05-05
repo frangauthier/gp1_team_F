@@ -1,11 +1,17 @@
 extends CharacterBody2D
 
+@export var footstep_sfx: AudioStream
+
+@onready var sfx_player = $FootstepPlayer
+
 signal health_changed(current_health)
 
 const SPEED = 400.0
 const JUMP_VELOCITY = -450.0
+const FOOTSTEP_INTERVAL = 0.35  # Time between footsteps in seconds
 
 var health = 3
+var footstep_timer = 0.0
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -37,6 +43,16 @@ func _physics_process(delta: float) -> void:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	update_state()
+	
+	# Handle footstep sound timer
+	if is_moving():
+		footstep_timer -= delta
+		if footstep_timer <= 0.0:
+			play_footstep()
+			footstep_timer = FOOTSTEP_INTERVAL
+	else:
+		footstep_timer = 0.0  # Reset timer when not moving
+	
 	move_and_slide()
 
 func update_state():
@@ -47,6 +63,12 @@ func update_state():
 	$AnimationTree["parameters/conditions/is_crouched"] = Input.is_action_pressed("ui_down") and is_on_floor()
 	$AnimationTree["parameters/conditions/is_not_crouched"] = not is_crouching() and is_on_floor()
 	$AnimationTree["parameters/conditions/is_attacking"] = Input.is_action_just_pressed("attack") and is_on_floor()
+
+func play_footstep():
+	# only play if on the ground and moving
+	if is_on_floor() and footstep_sfx != null:
+		sfx_player.stream = footstep_sfx
+		sfx_player.play()
 
 func is_moving() -> bool:
 	if is_on_floor() and abs(velocity.x) > 0.05:

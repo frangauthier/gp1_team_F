@@ -56,4 +56,10 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: CharacterBody2D) -> void:
 	print("skull collided with player")
+	# Scale the explosion to match the skull size
+	$SkullAnimatedSprite2D.scale = Vector2(2.0, 2.0)
+	$SkullAnimatedSprite2D.play("explode")
+	launched = false
+	set_process(false)
+	await $SkullAnimatedSprite2D.animation_finished
 	queue_free()

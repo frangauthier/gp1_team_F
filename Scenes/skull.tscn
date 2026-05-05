@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bsv3x3x68kvuc" path="res://Scripts/skull.gd" id="1_moowi"]
 [ext_resource type="Texture2D" uid="uid://dp4d6ufck32wm" path="res://Assets/Fire Skull/frame1.png" id="1_ot52h"]
+[ext_resource type="Texture2D" uid="uid://b5aerf53hd2j3" path="res://Assets/Explosion/spritesheet.png" id="2_7y606"]
 [ext_resource type="Texture2D" uid="uid://bkbaxdkoxc21r" path="res://Assets/Fire Skull/frame2.png" id="2_8o4ag"]
 [ext_resource type="Texture2D" uid="uid://bg6dshvsbfrmt" path="res://Assets/Fire Skull/frame3.png" id="3_5a5qj"]
 [ext_resource type="Texture2D" uid="uid://cprd0a0yaf32v" path="res://Assets/Fire Skull/frame4.png" id="4_lrbu0"]
@@ -10,8 +11,62 @@
 [ext_resource type="Texture2D" uid="uid://dt72wsxnq74rk" path="res://Assets/Fire Skull/frame7.png" id="7_tx4rw"]
 [ext_resource type="Texture2D" uid="uid://dvh00hfwkg40h" path="res://Assets/Fire Skull/frame8.png" id="8_bfvlm"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_7y606"]
+atlas = ExtResource("2_7y606")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvu15"]
+atlas = ExtResource("2_7y606")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27v78"]
+atlas = ExtResource("2_7y606")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30v2p"]
+atlas = ExtResource("2_7y606")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d51if"]
+atlas = ExtResource("2_7y606")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rf1fu"]
+atlas = ExtResource("2_7y606")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fknh"]
+atlas = ExtResource("2_7y606")
+region = Rect2(288, 0, 48, 48)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_jy6fi"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7y606")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvu15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27v78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30v2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d51if")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rf1fu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fknh")
+}],
+"loop": false,
+"name": &"explode",
+"speed": 10.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_ot52h")
@@ -43,8 +98,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vqigx"]
-radius = 21.0
-height = 56.0
+radius = 12.0
+height = 40.0
 
 [node name="Skull" type="Area2D" unique_id=1721246609]
 collision_layer = 4
@@ -52,14 +107,14 @@ script = ExtResource("1_moowi")
 
 [node name="SkullAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=223142258]
 texture_filter = 1
+position = Vector2(6, -24)
+scale = Vector2(1, 1.039)
 sprite_frames = SubResource("SpriteFrames_jy6fi")
 animation = &"idle_left"
 autoplay = "idle_left"
-frame = 4
-frame_progress = 0.42111874
 
 [node name="SkullCollisionShape2D" type="CollisionShape2D" parent="." unique_id=642687715]
-position = Vector2(-4, 15)
+position = Vector2(1, -8)
 shape = SubResource("CapsuleShape2D_vqigx")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

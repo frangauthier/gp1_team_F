@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://sthsn3uh5mat"]
+
+[ext_resource type="AudioStream" uid="uid://dfhupkyxor1r7" path="res://Assets/Steps SFX/Grass/Corsica_S-Walking_on_snow_covered_gravel_and_ice_11.wav" id="1_88ugq"]
+[ext_resource type="AudioStream" uid="uid://belkojctvo6vu" path="res://Assets/Steps SFX/Grass/Corsica_S-Walking_on_snow_covered_gravel_and_ice_14.wav" id="2_tltvu"]
+[ext_resource type="AudioStream" uid="uid://du88x65vamdic" path="res://Assets/Steps SFX/Grass/Corsica_S-Walking_on_snow_covered_gravel_and_ice_23.wav" id="3_880hg"]
+[ext_resource type="AudioStream" uid="uid://7wwy613wybvs" path="res://Assets/Steps SFX/Grass/Corsica_S-Walking_on_snow_covered_gravel_and_ice_24.wav" id="4_gjuyh"]
+
+[resource]
+streams_count = 4
+stream_0/stream = ExtResource("1_88ugq")
+stream_1/stream = ExtResource("2_tltvu")
+stream_2/stream = ExtResource("3_880hg")
+stream_3/stream = ExtResource("4_gjuyh")

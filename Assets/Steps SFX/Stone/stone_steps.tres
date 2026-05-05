@@ -1,0 +1,15 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://c7wjshabbydl7"]
+
+[ext_resource type="AudioStream" uid="uid://belf54htqb48r" path="res://Assets/Steps SFX/Stone/metal_steps_01.wav" id="1_7aorp"]
+[ext_resource type="AudioStream" uid="uid://c37p6jref8rya" path="res://Assets/Steps SFX/Stone/metal_steps_02.wav" id="2_rs8ef"]
+[ext_resource type="AudioStream" uid="uid://bkfmx8qvgtnqg" path="res://Assets/Steps SFX/Stone/metal_steps_03.wav" id="3_te7gx"]
+[ext_resource type="AudioStream" uid="uid://bo40ka1q0av7p" path="res://Assets/Steps SFX/Stone/metal_steps_04.wav" id="4_oxmao"]
+[ext_resource type="AudioStream" uid="uid://k3tv4h1mx6uf" path="res://Assets/Steps SFX/Stone/metal_steps_05.wav" id="5_33ka7"]
+
+[resource]
+streams_count = 5
+stream_0/stream = ExtResource("1_7aorp")
+stream_1/stream = ExtResource("2_rs8ef")
+stream_2/stream = ExtResource("3_te7gx")
+stream_3/stream = ExtResource("4_oxmao")
+stream_4/stream = ExtResource("5_33ka7")

@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dhla8638aptyj" path="res://Scenes/chicken.tscn" id="4_dxkag"]
 [ext_resource type="PackedScene" uid="uid://csyk3qxfxi0h0" path="res://Scenes/hound.tscn" id="5_q6d4v"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="6_ed1mx"]
+[ext_resource type="AudioStream" uid="uid://c7wjshabbydl7" path="res://Assets/Steps SFX/Stone/stone_steps.tres" id="7_fef05"]
+[ext_resource type="AudioStream" uid="uid://dmdr8g6ejoj71" path="res://Assets/Lava Level Music/the_fire_dragon_loopv2.wav" id="8_ncevv"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_51e2h"]
 
@@ -370,6 +372,7 @@ position = Vector2(1434, 322)
 position = Vector2(359, 3)
 scale = Vector2(2, 2)
 collision_mask = 30
+footstep_sfx = ExtResource("7_fef05")
 
 [node name="Camera2D" type="Camera2D" parent="Knight" unique_id=1573655276]
 position = Vector2(1.5, 28.5)
@@ -377,6 +380,10 @@ limit_left = 0
 limit_top = 0
 limit_right = 3000
 limit_bottom = 700
+
+[node name="BGM" type="AudioStreamPlayer2D" parent="Knight" unique_id=2044921707]
+stream = ExtResource("8_ncevv")
+autoplay = true
 
 [node name="UI" type="Control" parent="." unique_id=827583735]
 layout_mode = 3

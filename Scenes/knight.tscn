@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://3p5upvotoaeu" path="res://Assets/Terrible Knight/player-Idle.png" id="4_mm0tc"]
 [ext_resource type="Texture2D" uid="uid://dqjmsqas3x8ue" path="res://Assets/Terrible Knight/player-Crouch.png" id="5_mm0tc"]
 [ext_resource type="Texture2D" uid="uid://vfbnkxa8a3sx" path="res://Assets/Terrible Knight/player-Jump.png" id="6_wfgnv"]
+[ext_resource type="AudioStream" uid="uid://sthsn3uh5mat" path="res://Assets/Steps SFX/Grass/grass_steps.tres" id="7_3ejob"]
 [ext_resource type="Texture2D" uid="uid://jmtvpwbchmud" path="res://Assets/Terrible Knight/player-Sword Slash.png" id="7_6bbg4"]
 [ext_resource type="Texture2D" uid="uid://bvgii2s6mgwsy" path="res://Assets/Terrible Knight/player-Run.png" id="7_mm0tc"]
 
@@ -253,6 +254,17 @@ tracks/2/keys = {
 "update": 1,
 "values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 }
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_r2uub"]
 _data = {
@@ -338,7 +350,7 @@ script = ExtResource("1_23j0x")
 texture_filter = 1
 texture = ExtResource("4_mm0tc")
 hframes = 4
-frame = 1
+frame = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2004385060]
 position = Vector2(2, 29)
@@ -358,3 +370,7 @@ parameters/conditions/is_moving = false
 parameters/conditions/is_not_crouched = false
 parameters/conditions/is_not_grounded = false
 parameters/conditions/is_not_moving = false
+
+[node name="FootstepPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1372253669]
+stream = ExtResource("7_3ejob")
+volume_db = 6.0
