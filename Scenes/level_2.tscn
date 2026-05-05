@@ -5,8 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://dcd41f4hnswa3" path="res://Assets/Floor Tiles2.png" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="3_v36qu"]
 [ext_resource type="AudioStream" uid="uid://cb86em5wyo6mf" path="res://Assets/Forest Level Music/Forest Whisper Theme/Forest Whisper.ogg" id="4_1q6tm"]
-[ext_resource type="AudioStream" uid="uid://cy6ycfgel7ruy" path="res://Assets/Steps SFX/Grass/grass_steps.tres" id="4_v36qu"]
 [ext_resource type="Script" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
+[ext_resource type="AudioStream" uid="uid://sthsn3uh5mat" path="res://Assets/Steps SFX/Grass/grass_steps.tres" id="4_v36qu"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_cggpd"]
 
@@ -1215,3 +1215,8 @@ limit_left = 0
 limit_top = 0
 limit_right = 3000
 limit_bottom = 700
+
+[node name="BGM" type="AudioStreamPlayer2D" parent="Knight" unique_id=1130047929]
+stream = ExtResource("4_1q6tm")
+volume_db = 10.0
+autoplay = true
