@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cskxlbepv8vgk"
+path="res://.godot/imported/squish_02.mp3-a24ce2c3ce7ed1fe37e1c042b8e0c351.mp3str"
+
+[deps]
+
+source_file="res://Assets/Steps SFX/Living Tissue/squish_02.mp3"
+dest_files=["res://.godot/imported/squish_02.mp3-a24ce2c3ce7ed1fe37e1c042b8e0c351.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

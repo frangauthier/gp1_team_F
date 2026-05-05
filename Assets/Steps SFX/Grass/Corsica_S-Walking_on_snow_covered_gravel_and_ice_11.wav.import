@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dfhupkyxor1r7"
+path="res://.godot/imported/Corsica_S-Walking_on_snow_covered_gravel_and_ice_11.wav-5ad5127dce158f7ce4813c5998e6203c.sample"
+
+[deps]
+
+source_file="res://Assets/Steps SFX/Grass/Corsica_S-Walking_on_snow_covered_gravel_and_ice_11.wav"
+dest_files=["res://.godot/imported/Corsica_S-Walking_on_snow_covered_gravel_and_ice_11.wav-5ad5127dce158f7ce4813c5998e6203c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -56,4 +56,16 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: CharacterBody2D) -> void:
 	print("skull collided with player")
+	
+	if body.is_in_group("player"):
+		body.take_damage()
+	
+	# Scale the explosion to match the skull size
+	$SkullAnimatedSprite2D.scale = Vector2(3.0, 3.0)
+	# Modulate the sprite to red for the explosion
+	$SkullAnimatedSprite2D.play("explode")
+	$ExplodeSFX.play()
+	launched = false
+	set_process(false)
+	await $SkullAnimatedSprite2D.animation_finished
 	queue_free()

@@ -2,7 +2,38 @@
 
 [ext_resource type="Script" uid="uid://cyvjxq7awp1n4" path="res://Scripts/hound.gd" id="1_3orfm"]
 [ext_resource type="Texture2D" uid="uid://c7jn7di0p6m32" path="res://Assets/Hell Hound/Spritesheets/hell-hound-run.png" id="1_774a7"]
+[ext_resource type="Texture2D" uid="uid://b5aerf53hd2j3" path="res://Assets/Explosion/spritesheet.png" id="2_e8r7c"]
 [ext_resource type="Texture2D" uid="uid://b1fiwdnlhqrkh" path="res://Assets/Hell Hound/Spritesheets/hell-hound-idle.png" id="2_tpyp3"]
+[ext_resource type="AudioStream" uid="uid://bl40tmsdar3hc" path="res://Assets/Dog SFX/dog-growl.ogg" id="4_db7m0"]
+[ext_resource type="AudioStream" uid="uid://v1m1il0ja3qp" path="res://Assets/Explosion SFX/8bit_bomb_explosion.wav" id="6_6ihtf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mmvo"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ktei"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wvt0n"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utdvd"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfyhi"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjt23"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hy1jb"]
+atlas = ExtResource("2_e8r7c")
+region = Rect2(288, 0, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_855k8"]
 atlas = ExtResource("2_tpyp3")
@@ -72,6 +103,32 @@ region = Rect2(256, 0, 64, 48)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_6mmvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ktei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wvt0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utdvd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfyhi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjt23")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hy1jb")
+}],
+"loop": false,
+"name": &"death",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_855k8")
 }, {
 "duration": 1.0,
@@ -137,7 +194,7 @@ height = 21.0
 radius = 5.5
 height = 24.0
 
-[node name="Hound" type="CharacterBody2D" unique_id=36335611]
+[node name="Hound" type="CharacterBody2D" unique_id=341123625]
 texture_filter = 1
 scale = Vector2(2, 2)
 collision_layer = 4
@@ -145,9 +202,9 @@ collision_mask = 3
 script = ExtResource("1_3orfm")
 
 [node name="HoundAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1459853429]
+texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_855k8")
 animation = &"idle"
-frame_progress = 0.088466026
 
 [node name="HoundCollisionShape2D" type="CollisionShape2D" parent="." unique_id=984895017]
 position = Vector2(-1.5, 13)
@@ -160,5 +217,14 @@ shape = SubResource("CapsuleShape2D_774a7")
 position = Vector2(-1.5, 13)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_tpyp3")
+
+[node name="GrowlSFX" type="AudioStreamPlayer2D" parent="." unique_id=1376307190]
+stream = ExtResource("4_db7m0")
+volume_db = 10.0
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1754660552]
+
+[node name="ExplodeSFX" type="AudioStreamPlayer2D" parent="." unique_id=655748833]
+stream = ExtResource("6_6ihtf")
 
 [connection signal="body_entered" from="HoundHitbox" to="." method="_on_hound_hitbox_body_entered"]

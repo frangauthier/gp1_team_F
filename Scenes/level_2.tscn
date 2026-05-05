@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://b86y35eew6j7i" path="res://Scenes/snake.tscn" id="2_1q6tm"]
 [ext_resource type="Texture2D" uid="uid://dcd41f4hnswa3" path="res://Assets/Floor Tiles2.png" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="3_v36qu"]
-[ext_resource type="Script" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_cggpd"]
 
@@ -1205,6 +1204,7 @@ wait_time = 6.0
 position = Vector2(359, 3)
 scale = Vector2(2, 2)
 collision_mask = 30
+footstep_sfx = ExtResource("4_v36qu")
 
 [node name="Camera2D" type="Camera2D" parent="Knight" unique_id=338085225]
 position = Vector2(1.5, 28.5)
@@ -1212,5 +1212,3 @@ limit_left = 0
 limit_top = 0
 limit_right = 3000
 limit_bottom = 700
-
-[connection signal="timeout" from="SnakeSpawner/SpawnSnakeTimer" to="SnakeSpawner" method="_on_spawn_snake_timer_timeout"]
