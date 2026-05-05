@@ -342,6 +342,9 @@ states/run/position = Vector2(386, 297)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_mm0tc"), "idle", "run", SubResource("AnimationNodeStateMachineTransition_wfgnv"), "run", "idle", SubResource("AnimationNodeStateMachineTransition_6bbg4"), "idle", "jump", SubResource("AnimationNodeStateMachineTransition_77tsj"), "jump", "idle", SubResource("AnimationNodeStateMachineTransition_hrqyj"), "idle", "crouch", SubResource("AnimationNodeStateMachineTransition_jddfi"), "crouch", "idle", SubResource("AnimationNodeStateMachineTransition_tsblf"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_5tnve"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_gg0x1")]
 graph_offset = Vector2(-156, -67)
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3ejob"]
+radius = 9.0
+
 [node name="knight" type="CharacterBody2D" unique_id=1858357050 groups=["player"]]
 collision_mask = 6
 script = ExtResource("1_23j0x")
@@ -374,3 +377,9 @@ parameters/conditions/is_not_moving = false
 [node name="FootstepPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1372253669]
 stream = ExtResource("7_3ejob")
 volume_db = 6.0
+
+[node name="KnightHitBox" type="Area2D" parent="." unique_id=889038907]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KnightHitBox" unique_id=1364998495]
+position = Vector2(2, 29)
+shape = SubResource("CapsuleShape2D_3ejob")

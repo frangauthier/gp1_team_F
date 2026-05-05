@@ -59,6 +59,7 @@ locale/translations=PackedStringArray("res://Localization/translation.en.transla
 2d_physics/layer_3="Enemy"
 2d_physics/layer_4="Start and End"
 2d_physics/layer_5="Floor and Ceiling"
+2d_physics/layer_6="Hazard"
 
 [rendering]
 
