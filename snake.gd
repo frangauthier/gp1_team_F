@@ -13,7 +13,7 @@ var run_direction = 0 # -1 = left, 1 = right
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	add_to_group("player")
+	#add_to_group("player")
 	add_to_group("snake")
 	_find_player()
 	if sprite:
