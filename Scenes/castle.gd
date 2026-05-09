@@ -59,3 +59,8 @@ func _on_next_level_area_body_entered(body: Node2D) -> void:
 			print("Player reached next level!")
 			
 		SceneManager.change_scene("res://Scenes/level_final.tscn")
+
+
+func _on_dead_zone_body_entered(body: Node2D) -> void:
+	if body.is_in_group("player"):
+		SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
