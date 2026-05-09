@@ -19,6 +19,16 @@ colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
 gradient = SubResource("Gradient_70gml")
 fill = 1
 fill_from = Vector2(0.52347416, 0.5093897)
+fill_to = Vector2(0.8943662, 0.1056338)
+
+[sub_resource type="Gradient" id="Gradient_on4kn"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0.32156864)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_70gml"]
+gradient = SubResource("Gradient_on4kn")
+fill = 1
+fill_from = Vector2(0.51877934, 0.48591548)
+fill_to = Vector2(0.8943662, 0.11502347)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_omtrn"]
 texture = ExtResource("3_h2ono")
@@ -343,6 +353,11 @@ texture = ExtResource("2_ys4pu")
 position = Vector2(193.99998, 383)
 scale = Vector2(2, 3.056)
 texture = SubResource("GradientTexture2D_8va2t")
+
+[node name="PointLight2D2" type="PointLight2D" parent="Parallax2D" unique_id=1954297344]
+position = Vector2(658, 675)
+scale = Vector2(8, 20)
+texture = SubResource("GradientTexture2D_70gml")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1402050365]
 position = Vector2(0, 12)
