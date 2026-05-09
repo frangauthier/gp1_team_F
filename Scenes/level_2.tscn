@@ -6,10 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://d2yj1vtjprxbk" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-tileset.png" id="3_cggpd"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="3_v36qu"]
 [ext_resource type="AudioStream" uid="uid://cb86em5wyo6mf" path="res://Assets/Forest Level Music/Forest Whisper Theme/Forest Whisper.ogg" id="4_1q6tm"]
-[ext_resource type="Script" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
+[ext_resource type="Script" uid="uid://2jsx0ibmew1j" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
 [ext_resource type="AudioStream" uid="uid://sthsn3uh5mat" path="res://Assets/Steps SFX/Grass/grass_steps.tres" id="4_v36qu"]
 [ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scripts/level.gd" id="5_level"]
-[ext_resource type="PackedScene" uid="uid://b45gtxyg5fwke" path="res://Scenes/potion.tscn" id="10_42uki"]
+[ext_resource type="PackedScene" uid="uid://b5kwilao7u7ty" path="res://Scenes/potion.tscn" id="10_42uki"]
+[ext_resource type="PackedScene" uid="uid://dbhssukbah2hj" path="res://Scenes/ui.tscn" id="11_t7v2y"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_cggpd"]
 normal = Vector2(-0.0064618383, -0.99997914)
@@ -1574,3 +1575,5 @@ position = Vector2(0, 753)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeadZOne" unique_id=1415053188]
 position = Vector2(2710, 69.5)
 shape = SubResource("RectangleShape2D_uhnj4")
+
+[node name="UI" parent="." unique_id=863959196 instance=ExtResource("11_t7v2y")]

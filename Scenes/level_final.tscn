@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://bmqnsp8cb7b81" path="res://Assets/Steps SFX/Living Tissue/tissue_steps.tres" id="7_dxkag"]
 [ext_resource type="AudioStream" uid="uid://dmdr8g6ejoj71" path="res://Assets/Lava Level Music/the_fire_dragon_loopv2.wav" id="8_ncevv"]
 [ext_resource type="Texture2D" uid="uid://bdwf2w2evktro" path="res://Assets/Living Tissue Platform (Legacy Collection)/tileset.png" id="9_dxkag"]
+[ext_resource type="PackedScene" uid="uid://dbhssukbah2hj" path="res://Scenes/ui.tscn" id="9_q6d4v"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_51e2h"]
 
@@ -283,6 +284,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="UI" unique_id=1391430145]
+visible = false
 
 [node name="ControlsHelp" type="MarginContainer" parent="UI/CanvasLayer" unique_id=1236706094]
 custom_minimum_size = Vector2(170, 0)
@@ -362,5 +364,7 @@ position = Vector2(812, 792)
 position = Vector2(1521, 40.00049)
 scale = Vector2(3000, 529.251)
 shape = SubResource("RectangleShape2D_ncevv")
+
+[node name="UI2" parent="." unique_id=863959196 instance=ExtResource("9_q6d4v")]
 
 [connection signal="timeout" from="SpawnSkullTimer" to="." method="_on_spawn_skull_timer_timeout"]

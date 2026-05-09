@@ -5,8 +5,9 @@
 [ext_resource type="AudioStream" uid="uid://c7wjshabbydl7" path="res://Assets/Steps SFX/Stone/stone_steps.tres" id="4_i6t4g"]
 [ext_resource type="AudioStream" uid="uid://cxq6dsxdvqthr" path="res://Assets/Castle Level Music/dungeon.ogg" id="5_p8jf4"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="6_8va2t"]
-[ext_resource type="PackedScene" uid="uid://b45gtxyg5fwke" path="res://Scenes/healthpickup.tscn" id="6_ys4pu"]
+[ext_resource type="PackedScene" uid="uid://d0ku1typs0o3m" path="res://Scenes/healthpickup.tscn" id="6_ys4pu"]
 [ext_resource type="PackedScene" uid="uid://b5kwilao7u7ty" path="res://Scenes/potion.tscn" id="7_h2ono"]
+[ext_resource type="PackedScene" uid="uid://dbhssukbah2hj" path="res://Scenes/ui.tscn" id="8_h2ono"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mu3l5"]
 
@@ -355,3 +356,5 @@ position = Vector2(188, 619)
 
 [node name="Potion" parent="." unique_id=1361228841 instance=ExtResource("7_h2ono")]
 position = Vector2(644, 617)
+
+[node name="UI" parent="." unique_id=863959196 instance=ExtResource("8_h2ono")]
