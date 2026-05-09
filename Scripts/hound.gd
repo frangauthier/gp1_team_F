@@ -43,12 +43,15 @@ func _physics_process(delta: float) -> void:
 		
 func check_for_player() -> void:
 	if not player:
-		print("HOUND cant find player")
-		return
-	if player:
-		var distance = global_position.distance_to(player.global_position)
-		if distance < detection_range:
-			start_running()
+		var players = get_tree().get_nodes_in_group("player")
+		if players.size() > 0:
+			player = players[0]
+		else:
+			print("HOUND cant find player")
+			return
+	var distance = global_position.distance_to(player.global_position)
+	if distance < detection_range:
+		start_running()
 			
 func start_running() -> void:
 	is_running = true

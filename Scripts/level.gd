@@ -177,7 +177,7 @@ func _on_next_level_entered(body: Node2D) -> void:
 
 		print("Player reached next level!")
 
-		SceneManager.change_scene("res://Scenes/level_final.tscn")
+		SceneManager.change_scene("res://Scenes/tutorial.tscn")
 
 
 func _on_dead_zone_entered(body: Node2D) -> void:

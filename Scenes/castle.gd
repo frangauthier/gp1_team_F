@@ -10,7 +10,7 @@ var lantern_copies = []
 var window_copies = []
 
 func _ready() -> void:
-
+	
 	# Lantern light copies
 	for i in range(-NUM_COPIES, NUM_COPIES + 1):
 
@@ -52,3 +52,10 @@ func _process(delta: float) -> void:
 	for data in window_copies:
 
 		data.node.global_position = window_light.global_position + Vector2(data.offset, 0)
+
+
+func _on_next_level_area_body_entered(body: Node2D) -> void:
+		if body.is_in_group("player"):
+			print("Player reached next level!")
+			
+		SceneManager.change_scene("res://Scenes/level_final.tscn")
