@@ -4,7 +4,7 @@ extends CharacterBody2D
 
 @onready var sfx_player = $FootstepPlayer
 
-signal health_changed(current_health)
+signal health_changed
 
 var SPEED = 400.0
 var JUMP_VELOCITY = -460.0
@@ -95,14 +95,14 @@ func heal(increase):
 	if health == 3:
 		return
 	health = increase
-	health_changed.emit(health)
+	health_changed.emit()
 	print(health)
 
 func take_damage():
 	var current_time = Time.get_ticks_msec() / 1000.0
 	if current_time - last_damage_time >= damage_cooldown:
 		health -= 1
-		health_changed.emit(health)
+		health_changed.emit()
 		last_damage_time = current_time
 		print("Player took damage! Health: ", health)
 

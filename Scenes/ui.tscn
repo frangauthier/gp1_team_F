@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dbhssukbah2hj"]
 
 [ext_resource type="Texture2D" uid="uid://ddf4e67eqmlqc" path="res://Assets/heart.png" id="1_jxero"]
+[ext_resource type="Script" uid="uid://byx3rygjcapxn" path="res://Scenes/ui.gd" id="1_qdvrb"]
 
 [node name="UI" type="Control" unique_id=863959196]
 layout_mode = 3
@@ -10,6 +11,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.99848175, 1.5246234)
+script = ExtResource("1_qdvrb")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=554755593]
 
