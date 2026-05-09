@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://8f3e81rqynje"]
 
 [ext_resource type="Texture2D" uid="uid://bo2plmufht6fl" path="res://Assets/orig.png" id="1_12fag"]
+[ext_resource type="Script" uid="uid://eaq0cxy5nyq7" path="res://Scripts/forest_level.gd" id="1_ait6c"]
 [ext_resource type="PackedScene" uid="uid://b86y35eew6j7i" path="res://Scenes/snake.tscn" id="2_1q6tm"]
 [ext_resource type="Texture2D" uid="uid://dcd41f4hnswa3" path="res://Assets/Floor Tiles2.png" id="2_12fag"]
 [ext_resource type="Texture2D" uid="uid://ri34p6ryaofv" path="res://Assets/potion.png" id="2_t7v2y"]
@@ -1480,7 +1481,8 @@ size = Vector2(34, 146)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uhnj4"]
 size = Vector2(5440, 81)
 
-[node name="level2" type="Node2D" unique_id=1991577664]
+[node name="ForestLevel" type="Node2D" unique_id=1991577664]
+script = ExtResource("1_ait6c")
 
 [node name="Boundaries" type="Node2D" parent="." unique_id=747721092]
 
