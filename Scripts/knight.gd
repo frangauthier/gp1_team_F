@@ -102,9 +102,10 @@ func take_damage():
 	var current_time = Time.get_ticks_msec() / 1000.0
 	if current_time - last_damage_time >= damage_cooldown:
 		health -= 1
+		print("Player took damage! Health: ", health)
+		print("Emitting health_changed signal...")
 		health_changed.emit()
 		last_damage_time = current_time
-		print("Player took damage! Health: ", health)
 		
 		if health <= 0:
 			print("Player is dead!")
