@@ -682,11 +682,11 @@ position = Vector2(2122, 297)
 position = Vector2(3005, 603)
 
 [node name="DeadZone" type="Area2D" parent="." unique_id=1138040082]
-position = Vector2(812, 792)
+position = Vector2(814, 914)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeadZone" unique_id=1224516165]
-position = Vector2(1521, 40.00049)
-scale = Vector2(3000, 529.251)
+position = Vector2(500, 40)
+scale = Vector2(1000, 176.417)
 shape = SubResource("RectangleShape2D_8mnmb")
 
 [connection signal="body_entered" from="NextLevelArea" to="." method="_on_next_level_area_body_entered"]
