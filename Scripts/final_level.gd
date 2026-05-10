@@ -1,18 +1,70 @@
 extends Node
 
 var skull_scene = preload("res://Scenes/skull.tscn")
+@onready var dripping_light = $Parallax2D/DrippingLight
+@onready var double_light = $Parallax2D/DoubleDripLight2D
+
+var dripping_copies = []
+var double_copies = []
+
+const REPEAT_WIDTH = 1296
+const NUM_COPIES = 5
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if has_node("SpawnSkullTimer"):
 		$SpawnSkullTimer.wait_time = 2.0
 		$SpawnSkullTimer.start()
+		
+	# =========================
+	# Repeating lantern lights
+	# =========================
+	for i in range(-NUM_COPIES, NUM_COPIES + 1):
+		if i == 0:
+			continue
+
+		var copy = dripping_light.duplicate()
+
+		$Parallax2D.add_child(copy)
+
+		dripping_copies.append({
+			"node": copy,
+			"offset": i * REPEAT_WIDTH
+		})
+
+	# ========================
+	# Repeating window lights
+	# ========================
+	for i in range(-NUM_COPIES, NUM_COPIES + 1):
+		if i == 0:
+			continue
+
+		var copy = double_light.duplicate()
+
+		$Parallax2D.add_child(copy)
+
+		double_copies.append({
+			"node": copy,
+			"offset": i * REPEAT_WIDTH
+		})
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("hide") and has_node("UI/CanvasLayer"):
 		$UI/CanvasLayer.visible = !$UI/CanvasLayer.visible
+	
+	# ======================
+	# Move lantern copies
+	# ======================
+	for data in dripping_copies:
+		data.node.global_position = dripping_light.global_position + Vector2(data.offset, 0)
+
+	# ======================
+	# Move window copies
+	# ======================
+	for data in double_copies:
+		data.node.global_position = double_light.global_position + Vector2(data.offset, 0)
 
 func spawn_skull(spawn_margin: float = 150.0) -> void:
 
