@@ -54,13 +54,13 @@ func _process(delta: float) -> void:
 		data.node.global_position = window_light.global_position + Vector2(data.offset, 0)
 
 
-func _on_next_level_area_body_entered(body: Node2D) -> void:
-		if body.is_in_group("player"):
-			print("Player reached next level!")
-			
-		SceneManager.change_scene("res://Scenes/level_final.tscn")
 
 
 func _on_dead_zone_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
+
+func _on_next_level_area_body_entered(body: Node2D) -> void:
+	if body.is_in_group("player"):
+		print("Player reached next level!")
+		SceneManager.change_scene("res://Scenes/level_final.tscn")
