@@ -563,7 +563,7 @@ sources/0 = SubResource("TileSetAtlasSource_8va2t")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_koko0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8mnmb"]
-size = Vector2(20, 0.42798233)
+size = Vector2(6.2180004, 0.33302736)
 
 [node name="CastleLevel" type="Node2D" unique_id=1902895326]
 script = ExtResource("1_on4kn")
@@ -685,7 +685,7 @@ position = Vector2(3005, 603)
 position = Vector2(814, 914)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DeadZone" unique_id=1224516165]
-position = Vector2(500, 40)
+position = Vector2(-460, 31.624146)
 scale = Vector2(1000, 176.417)
 shape = SubResource("RectangleShape2D_8mnmb")
 
