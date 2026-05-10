@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 
 
 func _on_retry_button_pressed() -> void:
-	SceneManager.change_scene("res://Scenes/tutorial.tscn")
+	SceneManager.change_scene("res://Scenes/level_2.tscn")
 
 
 func _on_back_button_pressed() -> void:

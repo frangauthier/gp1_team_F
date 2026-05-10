@@ -60,6 +60,13 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pox6b"]
+height = 47.09083
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rku0m"]
+radius = 6.686494
+height = 65.51328
+
 [node name="Snake" type="CharacterBody2D" unique_id=1796582859]
 collision_layer = 4
 collision_mask = 3
@@ -73,16 +80,21 @@ autoplay = "default"
 frame_progress = 0.058047257
 flip_h = true
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=891998792]
-position = Vector2(-0.47537613, -3.238636)
-scale = Vector2(-1.951, 1.648)
-polygon = PackedVector2Array(-15, 16, 11, 15, 15, 8, 12, 4, 6, 0, 14, 1, 17, -3, 5, -6, -2, -3, 2, 5, 5, 9, 2, 11, -16, 13)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=271672517]
+position = Vector2(-3, 11.000001)
+rotation = -1.1553732
+shape = SubResource("CapsuleShape2D_pox6b")
 
 [node name="SnakeHitbox" type="Area2D" parent="." unique_id=1609314240]
 
-[node name="SnakeHitboxShape" type="CollisionPolygon2D" parent="SnakeHitbox" unique_id=1622478914]
-scale = Vector2(-1.951, 1.648)
-skew = 0.08028515
-polygon = PackedVector2Array(-15, 16, 11, 15, 15, 8, 12, 4, 6, 0, 14, 1, 17, -3, 5, -6, -2, -3, 2, 5, 5, 9, 2, 11, -16, 13)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SnakeHitbox" unique_id=1497916255]
+position = Vector2(0, 6)
+rotation = -1.0266731
+shape = SubResource("CapsuleShape2D_rku0m")
 
 [connection signal="body_entered" from="SnakeHitbox" to="." method="_on_snake_hitbox_body_entered"]
+
+[node name="EdgeRay" type="RayCast2D" parent="." unique_id=1234567890]
+enabled = true
+target_position = Vector2(16, 32)
+collision_mask = 1
