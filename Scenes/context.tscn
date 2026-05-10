@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cp5t62052p70o"]
+
+[ext_resource type="Texture2D" uid="uid://dxpixfmhmthvp" path="res://Assets/ContextBackground.png" id="1_dkjd1"]
+[ext_resource type="Script" uid="uid://dpp71wlsxb0wn" path="res://Scenes/context.gd" id="1_xw7gt"]
+
+[node name="Context" type="Node2D" unique_id=1547462771]
+script = ExtResource("1_xw7gt")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2065255469]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1920122377]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.9999981
+offset_top = -107.00001
+offset_right = 1321.0
+offset_bottom = 1448.7915
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4670946, 0.39422786)
+texture = ExtResource("1_dkjd1")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1910226339]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -146.0
+offset_top = -78.0
+offset_right = 326.0
+offset_bottom = 73.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.6110695, 0.7360682)
+theme_override_constants/margin_bottom = 40
+
+[node name="Button" type="Button" parent="CanvasLayer/MarginContainer" unique_id=910955641]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Begin"
+
+[connection signal="pressed" from="CanvasLayer/MarginContainer/Button" to="." method="_on_button_pressed"]

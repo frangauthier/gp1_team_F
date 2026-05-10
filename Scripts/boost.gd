@@ -27,6 +27,6 @@ func _on_body_entered(body: Node2D) -> void:
 
 func _on_timer_timeout() -> void:
 	if player and player.has_method("boost"):
-		player.boost(-450, 400)
+		player.boost(-460, 400)
 	
 	queue_free()

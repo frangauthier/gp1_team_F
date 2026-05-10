@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 	
 func _on_play_button_pressed() -> void:
 	$SFX.play()
-	SceneManager.change_scene("res://Scenes/level_2.tscn",{
+	SceneManager.change_scene("res://Scenes/context.tscn",{
 		"pattern": "scribbles",
 		"speed": 1
 	})
