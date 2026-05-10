@@ -1,0 +1,23 @@
+[gd_resource type="Theme" format=3 uid="uid://bv2e2cdvjea3i"]
+
+[ext_resource type="FontFile" uid="uid://d34rwi1016b4a" path="res://Assets/Fonts/OldeTome/OldeTome.ttf" id="1_m5nax"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m5nax"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lhlrc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qcu18"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.5137255)
+corner_radius_top_left = 70
+corner_radius_top_right = 70
+corner_radius_bottom_right = 70
+corner_radius_bottom_left = 70
+
+[resource]
+Button/colors/font_pressed_color = Color(0.63539076, 0.63539076, 0.63539076, 0.5568628)
+Button/fonts/font = ExtResource("1_m5nax")
+Button/styles/hover = SubResource("StyleBoxFlat_m5nax")
+Button/styles/normal = SubResource("StyleBoxFlat_lhlrc")
+Button/styles/pressed = SubResource("StyleBoxFlat_qcu18")

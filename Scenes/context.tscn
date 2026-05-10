@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dxpixfmhmthvp" path="res://Assets/ContextBackground.png" id="1_dkjd1"]
 [ext_resource type="Script" uid="uid://dpp71wlsxb0wn" path="res://Scenes/context.gd" id="1_xw7gt"]
+[ext_resource type="Theme" uid="uid://bv2e2cdvjea3i" path="res://Assets/button_theme.tres" id="3_r1mq2"]
 
 [node name="Context" type="Node2D" unique_id=1547462771]
 script = ExtResource("1_xw7gt")
@@ -35,6 +36,7 @@ offset_bottom = 73.0
 grow_horizontal = 2
 grow_vertical = 0
 scale = Vector2(0.6110695, 0.7360682)
+theme = ExtResource("3_r1mq2")
 theme_override_constants/margin_bottom = 40
 
 [node name="Button" type="Button" parent="CanvasLayer/MarginContainer" unique_id=910955641]

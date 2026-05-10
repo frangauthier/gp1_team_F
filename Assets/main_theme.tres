@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://c568n1jsqqp1t"]
 
-[ext_resource type="FontFile" uid="uid://c1l63a8w230lh" path="res://Assets/Fonts/Bebas_Neue,Orbitron/Orbitron/Orbitron-VariableFont_wght.ttf" id="1_0arac"]
 [ext_resource type="StyleBox" uid="uid://x7dmnar7mrig" path="res://Assets/button_hover.tres" id="1_xgdp2"]
+[ext_resource type="FontFile" uid="uid://d34rwi1016b4a" path="res://Assets/Fonts/OldeTome/OldeTome.ttf" id="1_xn4lo"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_d80jv"]
 color = Color(0, 0, 0, 0.59607846)
@@ -10,10 +10,10 @@ thickness = 2
 [resource]
 Button/colors/font_color = Color(1, 1, 1, 1)
 Button/colors/font_hover_color = Color(0, 0, 0, 1)
-Button/fonts/font = ExtResource("1_0arac")
+Button/fonts/font = ExtResource("1_xn4lo")
 Button/styles/hover = ExtResource("1_xgdp2")
 Button/styles/normal = ExtResource("1_xgdp2")
-CheckButton/fonts/font = ExtResource("1_0arac")
+CheckButton/fonts/font = ExtResource("1_xn4lo")
 CheckButton/styles/hover_pressed = ExtResource("1_xgdp2")
 CheckButton/styles/normal = ExtResource("1_xgdp2")
 CheckButton/styles/pressed = ExtResource("1_xgdp2")
@@ -23,4 +23,4 @@ Label/colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 Label/constants/shadow_offset_x = 0
 Label/constants/shadow_offset_y = -1
 Label/constants/shadow_outline_size = 6
-Label/fonts/font = ExtResource("1_0arac")
+Label/fonts/font = ExtResource("1_xn4lo")
