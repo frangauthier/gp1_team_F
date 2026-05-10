@@ -105,6 +105,10 @@ func take_damage():
 		health_changed.emit()
 		last_damage_time = current_time
 		print("Player took damage! Health: ", health)
+		
+		if health <= 0:
+			print("Player is dead!")
+			SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
 
 func boost(jumping, speed):
 	JUMP_VELOCITY = jumping
