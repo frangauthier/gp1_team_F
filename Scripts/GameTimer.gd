@@ -26,7 +26,7 @@ func _process(delta):
 	if current_time <= 0:
 		running = false
 		time_up.emit()
-		game_over_reason = "Time's Up"
+		game_over_reason = "TIMEUP"
 		SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
 
 

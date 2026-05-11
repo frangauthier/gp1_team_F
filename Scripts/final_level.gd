@@ -122,7 +122,7 @@ func _on_spawn_skull_timer_timeout() -> void:
 func _on_next_level_area_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		GameTimer.stop()
-		GameTimer.game_over_reason = "Just in time! You did not get executed"
+		GameTimer.game_over_reason = "JUST IN TIME"
 		SceneManager.change_scene("res://Scenes/victory_scene.tscn")
 
 

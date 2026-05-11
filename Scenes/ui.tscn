@@ -56,7 +56,6 @@ layout_mode = 2
 [node name="TimeRemainingLabel" type="Label" parent="CanvasLayer/TimeMarginContainer/HBoxContainer" unique_id=2077566346]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
-text = "Time Remaining:"
 
 [node name="TimeLabel" type="Label" parent="CanvasLayer/TimeMarginContainer/HBoxContainer" unique_id=1635382444]
 layout_mode = 2

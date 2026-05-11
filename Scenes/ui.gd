@@ -4,14 +4,16 @@ extends Control
 @onready var heart2 = $CanvasLayer/HeartsMarginContainer/HeartHBoxContainer/Heart2
 @onready var heart3 = $CanvasLayer/HeartsMarginContainer/HeartHBoxContainer/Heart3
 @onready var timer_label = $CanvasLayer/TimeMarginContainer/HBoxContainer/TimeLabel
+@onready var time_remaining_label = $CanvasLayer/TimeMarginContainer/HBoxContainer/TimeRemainingLabel
 
 var hearts = []
 var knight
 
 func _ready() -> void:
 	
-	GameTimer.time_changed.connect(update_timer_label) 
+	GameTimer.time_changed.connect(update_timer_label)
 	update_timer_label()
+	update_translations()
 
 	hearts = [
 		heart1,
@@ -67,6 +69,9 @@ func update_hearts() -> void:
 	for i in range(hearts.size()):
 		hearts[i].visible = i < PlayerData.health
 		print("  Heart ", i, " visible: ", hearts[i].visible)
+
+func update_translations() -> void:
+	time_remaining_label.text = tr("TIME REMAINING") + ":"
 
 func update_timer_label():
 

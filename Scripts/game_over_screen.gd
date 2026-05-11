@@ -5,9 +5,9 @@ extends Node2D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if GameTimer.game_over_reason != "":
-		label.text = GameTimer.game_over_reason
+		label.text = tr(GameTimer.game_over_reason)
 	else:
-		label.text = "Game Over"
+		label.text = tr("GAME OVER")
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

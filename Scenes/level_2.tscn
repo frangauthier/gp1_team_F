@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://d2yj1vtjprxbk" path="res://Assets/Old Dark Castle Tileset/old-dark-castle-interior-tileset.png" id="3_cggpd"]
 [ext_resource type="PackedScene" uid="uid://u1uctscehhle" path="res://Scenes/knight.tscn" id="3_v36qu"]
 [ext_resource type="AudioStream" uid="uid://cb86em5wyo6mf" path="res://Assets/Forest Level Music/Forest Whisper Theme/Forest Whisper.ogg" id="4_1q6tm"]
-[ext_resource type="Script" uid="uid://2jsx0ibmew1j" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
+[ext_resource type="Script" path="res://Scripts/snake_spawner.gd" id="4_snake_spawner"]
 [ext_resource type="AudioStream" uid="uid://sthsn3uh5mat" path="res://Assets/Steps SFX/Grass/grass_steps.tres" id="4_v36qu"]
 [ext_resource type="PackedScene" uid="uid://b5kwilao7u7ty" path="res://Scenes/potion.tscn" id="10_42uki"]
 [ext_resource type="PackedScene" uid="uid://dbhssukbah2hj" path="res://Scenes/ui.tscn" id="11_t7v2y"]
@@ -1551,7 +1551,7 @@ offset_right = 306.0
 offset_bottom = 177.0
 scale = Vector2(1.272666, 1.272666)
 theme_override_font_sizes/font_size = 29
-text = "Welcome to Knight Runner"
+text = "WELCOME TO KNIGHT RUNNER"
 
 [node name="DetailLabel" type="Label" parent="Control" unique_id=1180976177]
 layout_mode = 0
@@ -1560,58 +1560,56 @@ offset_top = 184.0
 offset_right = 233.0
 offset_bottom = 207.0
 scale = Vector2(1.272666, 1.272666)
-text = "Here are some important details"
+text = "HERE ARE SOME IMPORTANT DETAILS"
 
 [node name="Label1" type="Label" parent="Control" unique_id=1768852719]
 layout_mode = 0
-offset_left = -179.0
-offset_top = 236.0
-offset_right = 40.0
-offset_bottom = 259.0
+offset_left = -178.99998
+offset_top = 228.0
+offset_right = 40.000015
+offset_bottom = 251.0
 scale = Vector2(1.272666, 1.272666)
-text = "- Hearts in the top left corner represent your lives. Time remaining to the 
-right."
+text = "LABELONE"
 
 [node name="Label2" type="Label" parent="Control" unique_id=1968596604]
 layout_mode = 0
-offset_left = -179.0
-offset_top = 294.0
-offset_right = 376.0
-offset_bottom = 343.0
+offset_left = -181.0
+offset_top = 297.0
+offset_right = 281.80798
+offset_bottom = 346.0
 scale = Vector2(1.272666, 1.272666)
-text = "- You will encounter different enemies along the way. Each attack takes 
-away one of your lives. Run out and you start the mission over."
+text = "LABELTWO"
+autowrap_mode = 3
 
 [node name="Label3" type="Label" parent="Control" unique_id=1786924863]
 layout_mode = 0
 offset_left = -179.0
-offset_top = 359.0
-offset_right = 552.0
-offset_bottom = 408.0
+offset_top = 366.0
+offset_right = 282.23645
+offset_bottom = 411.5736
 scale = Vector2(1.272666, 1.272666)
-text = "- You need to make it through different obstacles. If you fall in a pit, 
-you start the mission over."
+text = "LABELTHREE"
+autowrap_mode = 3
 
 [node name="Label" type="Label" parent="Control" unique_id=2005624187]
 layout_mode = 0
 offset_left = -179.0
-offset_top = 422.0
-offset_right = 987.0
-offset_bottom = 497.0
+offset_top = 433.0
+offset_right = 283.80798
+offset_bottom = 497.43167
 scale = Vector2(1.272666, 1.272666)
-text = "- To help you on your journey, different pickups are available such as a
- heart to restore health, and a potion to boost your speed and jump 
-temporarily:"
+text = "LABELFOUR"
+autowrap_mode = 3
 
 [node name="Heart_IMG" type="Sprite2D" parent="." unique_id=654724004]
 texture_filter = 1
-position = Vector2(-51, 479.99994)
+position = Vector2(340, 492.00003)
 scale = Vector2(0.055, 0.055)
 texture = SubResource("CompressedTexture2D_ait6c")
 
 [node name="Potion_IMG" type="Sprite2D" parent="." unique_id=249144650]
 texture_filter = 1
-position = Vector2(-4, 479)
+position = Vector2(386, 492)
 scale = Vector2(1.175, 1.175)
 texture = ExtResource("2_t7v2y")
 
@@ -1624,6 +1622,7 @@ tile_set = SubResource("TileSet_v36qu")
 collision_visibility_mode = 2
 
 [node name="DoorTile" type="TileMapLayer" parent="." unique_id=77546009]
+texture_filter = 1
 position = Vector2(0, 28)
 scale = Vector2(3, 3)
 tile_map_data = PackedByteArray("AABiAAwAAAAMAAwAAABiAA0AAAAMAA0AAABjAAwAAAAOAAwAAABjAA0AAAAOAA0AAABkAAsAAAAPAAsAAABkAAwAAAAPAAwAAABkAA0AAAAPAA0AAABlAAsAAAARAAoAAABlAAwAAAARAAsAAABlAA0AAAARAAwAAABmAAsAAAASAAoAAABmAAwAAAASAAsAAABmAA0AAAASAAwAAABnAAoAAAAhAAYAAABnAAsAAAAUAAoAAABnAAwAAAAUAAsAAABnAA0AAAAUAAwAAABoAAoAAAAiAAYAAABoAAsAAAAVAAoAAABoAAwAAAAVAAsAAABoAA0AAAAVAAwAAABpAAoAAAAtAAYAAABpAAsAAAAXAAoAAABpAAwAAAAXAAsAAABpAA0AAAAXAAwAAABqAAoAAAAtAAYAAABqAAsAAAAYAAoAAABqAAwAAAAYAAsAAABqAA0AAAAFAAoAAABrAAoAAAApAAYAAABrAAsAAAAaAAoAAABrAAwAAAAGAAkAAABsAAsAAAAbAAoAAABsAAwAAAAHAAkAAABrAA0AAAAGAAoAAABsAA0AAAAHAAoAAABtAAoAAAArAAYAAABtAAsAAAAdAAoAAABuAAoAAAAtAAYAAABuAAsAAAAeAAoAAABtAAwAAAAIAAkAAABtAA0AAAAIAAoAAABuAAwAAAAJAAkAAABuAA0AAAAJAAoAAABvAAoAAAAtAAYAAABvAAsAAAAgAAoAAABvAAwAAAAgAAsAAABvAA0AAAAKAAoAAABwAAoAAAAgAAkAAABwAAsAAAAgAAoAAABwAAwAAAAgAAsAAABwAA0AAAAgAAwAAABsAAoAAAAqAAYAAABrAAcAAAApAAMAAABrAAgAAAApAAQAAABrAAkAAAApAAUAAABsAAcAAAAqAAMAAABsAAgAAAAqAAQAAABsAAkAAAAqAAUAAABtAAcAAAArAAMAAABtAAgAAAArAAQAAABtAAkAAAArAAUAAABuAAcAAAAtAAMAAABuAAgAAAAtAAQAAABuAAkAAAAtAAUAAABvAAcAAAAtAAMAAABvAAgAAAAtAAQAAABvAAkAAAAtAAUAAABvAAMAAAAtAAMAAABvAAQAAAAtAAQAAABvAAUAAAAtAAUAAABvAAYAAAAtAAYAAABuAAMAAAAtAAMAAABuAAQAAAAtAAQAAABuAAUAAAAtAAUAAABuAAYAAAAtAAYAAABqAAcAAAAtAAMAAABqAAgAAAAtAAQAAABqAAkAAAAtAAUAAABpAAcAAAAtAAMAAABpAAgAAAAtAAQAAABpAAkAAAAtAAUAAABqAAMAAAAtAAMAAABqAAQAAAAtAAQAAABqAAUAAAAtAAUAAABqAAYAAAAtAAYAAABpAAMAAAAtAAMAAABpAAQAAAAtAAQAAABpAAUAAAAtAAUAAABpAAYAAAAtAAYAAABtAAYAAAAtAAMAAFBsAAYAAAAtAAQAAFBrAAYAAAAtAAUAAFBtAAUAAAAtAAMAAFBsAAUAAAAtAAQAAFBrAAUAAAAtAAUAAFBtAAQAAAAtAAMAAFBsAAQAAAAtAAQAAFBrAAQAAAAtAAUAAFBtAAMAAAAtAAMAAFBsAAMAAAAtAAQAAFBrAAMAAAAtAAUAAFBnAAkAAAAhAAUAAABoAAkAAAAiAAUAAABnAAcAAAAhAAUAAABnAAgAAAAhAAYAAABoAAcAAAAiAAUAAABoAAgAAAAiAAYAAABnAAUAAAAhAAUAAABnAAYAAAAhAAYAAABoAAUAAAAiAAUAAABoAAYAAAAiAAYAAABnAAMAAAAhAAUAAABnAAQAAAAhAAYAAABoAAMAAAAiAAUAAABoAAQAAAAiAAYAAABnAAEAAAAhAAUAAABnAAIAAAAhAAYAAABoAAEAAAAiAAUAAABoAAIAAAAiAAYAAABpAAAAAAAtAAQAAABpAAEAAAAtAAUAAABpAAIAAAAtAAYAAABqAAAAAAAtAAQAAABqAAEAAAAtAAUAAABqAAIAAAAtAAYAAABuAAAAAAAtAAQAAABuAAEAAAAtAAUAAABuAAIAAAAtAAYAAABvAAAAAAAtAAQAAABvAAEAAAAtAAUAAABvAAIAAAAtAAYAAABnAAAAAAAhAAYAAABoAAAAAAAiAAYAAABtAAIAAAAtAAMAAFBsAAIAAAAtAAQAAFBrAAIAAAAtAAUAAFBtAAEAAAAtAAMAAFBsAAEAAAAtAAQAAFBrAAEAAAAtAAUAAFBtAAAAAAAtAAMAAFBsAAAAAAAtAAQAAFBrAAAAAAAtAAUAAFA=")

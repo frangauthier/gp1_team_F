@@ -14,3 +14,16 @@ SOUND EFFECTS:,Sound Effects:,Effets sonores :,Efectos de sonido:
 TOGGLE FULLSCREEN,Toggle Fullscreen,Basculez en plein écran,Alternar pantalla completa
 AUDIO,Audio,Audio,Audio
 DISPLAY,Display,Affichage,Pantalla
+TIME REMAINING,Time Remaining,Temps Restant,Tiempo Restante
+RETRY,Retry,Réessayer
+BEGIN,Begin,Commencer
+WELCOME TO KNIGHT RUNNER,Welcome to Knight Runner,Bienvenue à Knight Runner 
+HERE ARE SOME IMPORTANT DETAILS,Here are some important details,Voici quelques détails importants
+LABELONE,- Hearts in the top left corner represent your lives. Time remaining to the \nright.,- Les cœurs dans le coin supérieur gauche représentent vos vies. \nLe temps restant à droite.
+LABELTWO,"- You will encounter different enemies along the way. Each attack takes away one of your lives. Run out and you start the mission over.","- Vous rencontrerez différents ennemis en cours de route. Chaque attaque emporte l’une de vos vies. Si vous les perdez toutes, la mission recommence."
+LABELTHREE,"- You need to make it through different obstacles. If you fall in a pit, you start the mission over.", "- Vous devez surmonter divers obstacles. Si vous tombez dans une fosse, vous recommencez la mission."
+LABELFOUR,"- To help you on your journey, different pickups are available such as a heart to restore health, and a potion to boost your speed and jump temporarily","- Pour vous aider dans votre voyage, différents consommables sont disponibles comme un cœur pour restaurer la santé et une potion pour augmenter votre vitesse et sauter temporairement"
+GAME OVER,Game Over,Fin de partie,Fin del Juego
+JUST IN TIME,Just in time! You did not get executed.,"Juste à temps!\nVous n'avez pas été exécuté.",¡Justo a tiempo! No fuiste ejecutado.
+TIMEUP,Time's Up,Temps écoulé
+OUT OF LIVES,Out of Lives,Plus de vies,Sin vidas

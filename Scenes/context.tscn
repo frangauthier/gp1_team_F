@@ -42,6 +42,6 @@ theme_override_constants/margin_bottom = 40
 [node name="Button" type="Button" parent="CanvasLayer/MarginContainer" unique_id=910955641]
 layout_mode = 2
 theme_override_font_sizes/font_size = 50
-text = "Begin"
+text = "BEGIN"
 
 [connection signal="pressed" from="CanvasLayer/MarginContainer/Button" to="." method="_on_button_pressed"]
