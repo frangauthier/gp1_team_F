@@ -31,7 +31,7 @@ func _ready() -> void:
 	print("UI _ready() - Found knight: ", knight)
 	
 	if knight:
-		print("Connecting signal from knight with health: ", knight.health)
+		print("Connecting signal from knight with health: ", PlayerData.health)
 		if not knight.health_changed.is_connected(update_hearts):
 			knight.health_changed.connect(update_hearts)
 			print("Signal connected successfully")
@@ -59,7 +59,7 @@ func update_hearts() -> void:
 		print("ERROR in update_hearts: knight is null!")
 		return
 
-	print("update_hearts called: knight.health = ", knight.health)
+	print("update_hearts called: PlayerData.health = ", PlayerData.health)
 	for i in range(hearts.size()):
-		hearts[i].visible = i < knight.health
+		hearts[i].visible = i < PlayerData.health
 		print("  Heart ", i, " visible: ", hearts[i].visible)

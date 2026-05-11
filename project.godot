@@ -24,6 +24,7 @@ config/icon="res://icon.svg"
 SceneManager="*uid://j20v4cg7v8m1"
 SettingsManager="*uid://pig1j5olhmlq"
 AudioManager="*uid://b17sfwnps4lm6"
+PlayerData="*uid://cibfltico6x0r"
 
 [editor_plugins]
 

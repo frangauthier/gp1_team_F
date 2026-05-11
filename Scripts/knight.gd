@@ -10,7 +10,6 @@ var SPEED = 400.0
 var JUMP_VELOCITY = -460.0
 const FOOTSTEP_INTERVAL = 0.45  # Time between footsteps in seconds
 
-var health = 3
 var footstep_timer = 0.0
 var last_damage_time = 0.0
 var damage_cooldown = 0.5  # Prevent damage every frame
@@ -92,22 +91,24 @@ func is_crouching() -> bool:
 		return false
 		
 func heal(increase):
-	if health == 3:
-		return
-	health = increase
+	PlayerData.health += increase
+	
+	if PlayerData.health > PlayerData.max_health:
+		PlayerData.health = PlayerData.max_health
+	
 	health_changed.emit()
-	print(health)
+	print(PlayerData.health)
 
 func take_damage():
 	var current_time = Time.get_ticks_msec() / 1000.0
 	if current_time - last_damage_time >= damage_cooldown:
-		health -= 1
-		print("Player took damage! Health: ", health)
+		PlayerData.health -= 1
+		print("Player took damage! Health: ", PlayerData.health)
 		print("Emitting health_changed signal...")
 		health_changed.emit()
 		last_damage_time = current_time
 		
-		if health <= 0:
+		if PlayerData.health <= 0:
 			print("Player is dead!")
 			SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
 
