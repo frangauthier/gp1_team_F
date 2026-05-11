@@ -85,7 +85,9 @@ func _on_dead_zone_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 
 		print("Player hit dead zone!")
-
+		
+		GameTimer.stop()
+		GameTimer.game_over_reason = "You Died"
 		SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
 
 

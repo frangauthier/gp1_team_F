@@ -13,5 +13,7 @@ func _process(delta: float) -> void:
 
 func _on_button_pressed() -> void:
 	PlayerData.health = PlayerData.max_health
+	GameTimer.reset()
+	GameTimer.start()
 	SceneManager.change_scene("res://Scenes/level_2.tscn")
 	

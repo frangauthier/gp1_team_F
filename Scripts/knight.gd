@@ -110,6 +110,8 @@ func take_damage():
 		
 		if PlayerData.health <= 0:
 			print("Player is dead!")
+			GameTimer.stop()
+			GameTimer.game_over_reason = "Out of Lives"
 			SceneManager.change_scene("res://Scenes/game_over_screen.tscn")
 
 func boost(jumping, speed):

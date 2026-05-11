@@ -1,10 +1,13 @@
 extends Node2D
 
+@onready var label = $CanvasLayer/MarginContainer/VBoxContainer/Label
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass
-
+	if GameTimer.game_over_reason != "":
+		label.text = GameTimer.game_over_reason
+	else:
+		label.text = "Game Over"
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -13,6 +16,8 @@ func _process(delta: float) -> void:
 
 func _on_retry_button_pressed() -> void:
 	PlayerData.health = PlayerData.max_health
+	GameTimer.reset()
+	GameTimer.start()
 	SceneManager.change_scene("res://Scenes/level_2.tscn")
 
 

@@ -25,6 +25,7 @@ SceneManager="*uid://j20v4cg7v8m1"
 SettingsManager="*uid://pig1j5olhmlq"
 AudioManager="*uid://b17sfwnps4lm6"
 PlayerData="*uid://cibfltico6x0r"
+GameTimer="*uid://c5kcn20qrggue"
 
 [editor_plugins]
 
